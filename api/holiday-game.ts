@@ -29,11 +29,6 @@ const STICKERS: Record<string, string> = {
 
 // What a referred friend is told about each offer, and where it lives on the site.
 const REFERRAL_OFFERS: Record<string, { label: string; blurb: string; path: string }> = {
-  holiday: {
-    label: 'the free Holiday Edition of Empire of Light',
-    blurb: 'A free, small-group experience for reimagining what the holidays are like and making some of those ideas come true this year.',
-    path: '/holiday',
-  },
   cohort: {
     label: 'the Now What? Cohort',
     blurb: 'A six-week group for anyone in the middle of a life shift who wants to figure out what’s next.',

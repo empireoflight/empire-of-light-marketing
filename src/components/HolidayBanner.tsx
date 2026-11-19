@@ -23,19 +23,19 @@ function Bulbs({ count, offset = 0 }: { count: number; offset?: number }) {
   )
 }
 
-/** Home page announcement for the Holiday Edition: festive on purpose. */
+/** Home page announcement for the holiday lights game: festive on purpose. */
 export function HolidayBanner() {
   return (
     <Link
-      to="/holiday"
-      onClick={() => track('event_banner_click', { location: 'home', event: 'holiday-edition' })}
+      to="/holiday-game"
+      onClick={() => track('event_banner_click', { location: 'home', event: 'holiday-game' })}
       className="flex items-center justify-center gap-4 px-4 py-3 text-center text-[14px] font-bold md:text-[16px]"
       style={{ ...DISPLAY, background: 'repeating-linear-gradient(135deg, #C8281A 0 22px, #D8301F 22px 44px)', color: '#FFFFFF', textShadow: '0 1px 2px rgba(0,0,0,.35)' }}
     >
       <span className="hidden sm:block">
         <Bulbs count={5} />
       </span>
-      <span>Holiday Edition! Free! Reimagine your holiday traditions with us &rarr;</span>
+      <span>Play the Holiday Lights Game! Discounts and free art inside &rarr;</span>
       <span className="hidden sm:block">
         <Bulbs count={5} offset={2} />
       </span>

@@ -32,7 +32,7 @@ export default function HomePage() {
       <Seo path="/" />
       <MarketingHeader />
 
-      {/* Seasonal: Holiday Edition announcement + snow. The AI Week banner this replaced is still available at /event/ai-week. */}
+      {/* Seasonal: holiday lights game announcement + snow. The AI Week banner this replaced is still available at /event/ai-week. */}
       <Snowfall />
       <HolidayBanner />
 

@@ -28,12 +28,6 @@ export const SEO_PAGES: Record<string, PageSeo> = {
     description:
       'A six-week group experience for people navigating a major life change. Explore a vision for what\'s next, experiment with living into it, and work through the friction together.',
   },
-  '/holiday': {
-    title: 'Holiday Edition (Free) | Empire of Light',
-    description:
-      'Do you dread the holidays? Join the free Empire of Light Holiday Edition: a kickoff call, a Reimagine → Do workshop, weekly drop-ins, and a January reflection. Reimagine your holiday traditions.',
-    image: '/og-holiday.png',
-  },
   '/holiday-game': {
     title: 'Holiday Lights Game | Empire of Light',
     description: 'Light up the board and see which holiday offer from Empire of Light is waiting for you.',

@@ -12,7 +12,7 @@ import { Seo } from '../components/Seo'
 import { DISPLAY, primaryButton } from '../components/shared'
 
 type Phase = 'gate' | 'cycling' | 'ready'
-type OfferId = 'holiday' | 'cohort' | 'team' | 'referral'
+type OfferId = 'cohort' | 'team' | 'referral'
 type ClaimStatus = 'idle' | 'submitting' | 'success' | 'error'
 
 interface Offer {
@@ -34,14 +34,6 @@ interface Offer {
 }
 
 const OFFERS: Offer[] = [
-  {
-    id: 'holiday',
-    title: 'Free Holiday Edition of Empire of Light',
-    body: 'Great if you want to reimagine what your holidays are like and make some of your ideas come true this year.',
-    perk: 'Free',
-    color: '#5BE37B',
-    cta: { label: 'Join the Holiday Edition', to: '/holiday#signup' },
-  },
   {
     id: 'cohort',
     title: '20% off the January Now What? Cohort',
@@ -86,7 +78,6 @@ const STICKERS = [
 const GAME_ENDS = Date.parse('2026-12-31T23:59:59-08:00')
 
 const REFERRAL_CHOICES = [
-  { id: 'holiday', label: 'Free Holiday Edition' },
   { id: 'cohort', label: 'Now What? Cohort' },
   { id: 'team', label: 'Team Hivemindset Vision Program' },
   { id: 'unsure', label: 'Not sure. You pick!' },
@@ -141,8 +132,8 @@ const PEG_TILT = PEGS.map((_, i) => {
   return { dx: Math.cos(angle) * length, dy: Math.sin(angle) * length }
 })
 
-/** The four offer pegs come from four different color families, so each offer has its own recognizable peg. */
-const OFFER_COLOR_GROUPS = [[GREEN], [TEAL], [ORANGE], [AMBER, WHITE]]
+/** The three offer pegs come from three different color families, so each offer has its own recognizable peg. */
+const OFFER_COLOR_GROUPS = [[TEAL], [ORANGE], [AMBER, WHITE]]
 function pickOfferPegs(): number[] {
   const groups = pickRandom(OFFER_COLOR_GROUPS, OFFER_COLOR_GROUPS.length)
   return groups.map((colors) => pickRandom(PEGS.map((_, i) => i).filter((i) => colors.includes(PEGS[i].color)), 1)[0])
@@ -320,7 +311,7 @@ export default function HolidayGamePage() {
                 <OfferCard key={chosenOffer.id} offer={{ ...chosenOffer, color: accent }} email={email} subscribe={subscribe} />
               ) : (
                 <p className="m-0 text-center text-[15px]" style={{ color: 'rgba(251,247,242,.55)' }}>
-                  Four pegs are glowing. Find them.
+                  Three pegs are glowing. Find them.
                 </p>
               )}
               <div className="mt-8 text-center">
