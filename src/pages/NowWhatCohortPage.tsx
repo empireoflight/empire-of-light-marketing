@@ -6,31 +6,34 @@ import { MarketingFooter } from '../components/MarketingFooter'
 import { Seo } from '../components/Seo'
 import { BOOKING_URL, DISPLAY, Eyebrow, primaryButton, secondaryButtonOnDark, trackBooking } from '../components/shared'
 
-const TRANSITIONS = [
-  'Discovering you’re neurodivergent later in life',
-  'The end of a marriage',
-  'Another major life transition',
-]
+const FACTS = ['January cohort', 'Fridays at 11am Pacific · Online', 'Fewer than 10 people']
 
-const FACTS = ['Next cohort starts in January', 'Fridays at 11am Pacific, online', 'Small group, under 10 people']
-
-const INCLUDES = [
-  'A six-week group experience, starting in January',
-  'Live online sessions every Friday at 11am Pacific',
-  'A small group, kept under 10 people',
-  'Guided vision-setting and individual reflection',
-  'Experiments to help you bring your vision into everyday life',
-  'Space to explore the friction, patterns, and discoveries that emerge',
-  'A community of people navigating their own next chapters',
-  'Access to the Empire of Light app and methodology',
+const MAYBES = [
+  'sell all our belongings and move to a commune together. Probably kidding!',
+  'become a support network that helps each other navigate life differently.',
+  'incubate a new project, or discover something none of us had imagined.',
 ]
 
 const CYCLE = [
-  { stage: 'Reimagine', body: 'Set a vision for what you want your life to feel like, even if it’s still fuzzy.' },
-  { stage: 'Do', body: 'Run small experiments that start bringing that vision into everyday life. We also help you figure out what to minimize in your life, so you have the time and energy to try them.' },
-  { stage: 'Unlearn', body: 'Notice and work through the friction, fear, and old patterns that come up.' },
-  { stage: 'Evolve', body: 'Learn from what happened, and let your vision grow with you.' },
+  { stage: 'Reimagine', body: 'Explore what you actually want, beyond what you’ve been taught is possible.' },
+  { stage: 'Do', body: 'Start experimenting. Bring your vision into everyday life and see what we might create together.' },
+  { stage: 'Unlearn', body: 'Notice the friction, fears, and old patterns that emerge, and question what you’ve been conditioned to accept.' },
+  { stage: 'Evolve', body: 'Learn from what happens. Let your vision grow and change.' },
 ]
+
+const INCLUDES = [
+  'A six-week collaborative incubator',
+  'Live online sessions every Friday at 11am Pacific',
+  'A small group of fewer than 10 people',
+  'Guided vision-setting and individual reflection',
+  'Experiments to bring new possibilities into everyday life',
+  'Space to explore friction, patterns, and discoveries',
+  'Access to the Empire of Light app and methodology',
+]
+
+const h2Class = 'm-0 text-[30px] leading-[1.12] font-light md:text-[42px] md:leading-[1.08]'
+const h2Style = { ...DISPLAY, letterSpacing: '.02em', color: '#131114' }
+const bodyClass = 'm-0 text-[17px] leading-[1.7] md:text-[18px]'
 
 export default function NowWhatCohortPage() {
   return (
@@ -49,17 +52,19 @@ export default function NowWhatCohortPage() {
         />
         <div className="relative mx-auto max-w-[900px] text-center">
           <div className="mb-7 text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ ...DISPLAY, color: '#FEE16A' }}>
-            Now What? Cohort
+            A new experiment from Empire of Light
           </div>
           <h1
-            className="m-0 mb-7 text-[36px] leading-[1.1] font-light md:text-[50px] lg:text-[60px] lg:leading-[1.06]"
+            className="m-0 mb-8 text-[38px] leading-[1.1] font-light md:text-[56px] lg:text-[64px] lg:leading-[1.06]"
             style={{ ...DISPLAY, letterSpacing: '.02em', color: '#FBF7F2' }}
           >
-            You know this life ain&rsquo;t it. But you&rsquo;re not quite sure what comes next.
+            Now What? New Earth Incubator
           </h1>
-          <p className="mx-auto mb-10 max-w-[640px] text-[18px] leading-[1.5] md:text-[21px]" style={{ color: 'rgba(251,247,242,.78)' }}>
-            A group experience for figuring out who you actually are and what you actually want, and for starting to live into it,
-            with other people doing the same.
+          <p className="mx-auto mb-6 max-w-[760px] text-[22px] leading-[1.35] font-light md:text-[30px]" style={{ ...DISPLAY, letterSpacing: '.01em', color: '#FEE16A' }}>
+            What if we stopped trying to make the existing world work for us&mdash;and started creating a better one?
+          </p>
+          <p className="mx-auto mb-10 max-w-[620px] text-[18px] leading-[1.5] font-semibold md:text-[21px]" style={{ color: '#FBF7F2' }}>
+            First we dream about a different world. Then we start building it.
           </p>
           <div className="mx-auto mb-10 flex max-w-[760px] flex-wrap justify-center gap-2.5">
             {FACTS.map((fact) => (
@@ -90,55 +95,108 @@ export default function NowWhatCohortPage() {
         </div>
       </section>
 
-      {/* Who it's for */}
+      {/* The better way */}
       <section className="px-6 py-16 md:px-8 md:py-24">
-        <div className="mx-auto max-w-[720px]">
-          <Eyebrow>Who it&rsquo;s for</Eyebrow>
-          <div className="mb-8 flex flex-wrap gap-3">
-            {TRANSITIONS.map((item) => (
-              <div
-                key={item}
-                className="rounded-full border px-5 py-3 text-[15px] font-medium md:text-[16px]"
-                style={{ borderColor: '#D8D2DC', background: '#FFFFFF', color: '#131114' }}
-              >
-                {item}
-              </div>
-            ))}
-          </div>
+        <div className="mx-auto max-w-[760px]">
+          <h2 className={`${h2Class} mb-8`} style={h2Style}>
+            There has got to be a better way.
+          </h2>
           <div className="flex flex-col gap-5">
-            <p className="m-0 text-[17px] leading-[1.75] md:text-[18px]" style={{ color: '#131114' }}>
-              Maybe you discovered later in life that you&rsquo;re neurodivergent. Maybe your marriage ended. Maybe something happened
-              that made you realize the life you&rsquo;ve been living doesn&rsquo;t feel like yours anymore.
+            <p className={bodyClass} style={{ color: '#131114' }}>
+              You can feel it. The way we&rsquo;ve been living, working, and relating isn&rsquo;t it. Maybe you&rsquo;ve unmasked, left a
+              relationship, questioned everything you thought you knew, or simply started imagining something radically different.
             </p>
-            <p className="m-0 text-[17px] leading-[1.75] md:text-[18px]" style={{ color: '#544D5A' }}>
-              Whatever brought you here, you know something needs to change. But figuring out who you are, what you actually want,
-              and how to get there can feel overwhelming when everything you&rsquo;ve known is being called into question.
+            <p className="m-0 mt-3 text-[24px] leading-[1.3] font-light md:text-[30px]" style={{ ...DISPLAY, letterSpacing: '.01em', color: '#131114' }}>
+              What would it look like to build a life that actually works for us?
             </p>
-            <p className="m-0 text-[17px] leading-[1.75] md:text-[18px]" style={{ color: '#544D5A' }}>
-              Most of us know who we don&rsquo;t want to be. That&rsquo;s a real starting point. The cohort helps you work out who you
-              do want to be, and start becoming that person.
+            <p className="m-0 text-[19px] leading-[1.6] md:text-[21px]" style={{ ...DISPLAY, fontWeight: 500, color: '#A96D0F' }}>
+              How do we want to work? Live? Play? Raise our kids? Care for our elders? Build community? Spend our time and energy?
+            </p>
+            <p className={bodyClass} style={{ color: '#544D5A' }}>
+              New Earth Incubator is a space to rethink these things together, and start doing something about them.
             </p>
           </div>
         </div>
       </section>
 
-      {/* How it works: the cycle */}
+      {/* Let's build the future now */}
+      <section className="px-6 py-16 md:px-8 md:py-24" style={{ background: '#FFFFFF' }}>
+        <div className="mx-auto max-w-[1000px]">
+          <h2 className={`${h2Class} mb-6`} style={h2Style}>
+            Let&rsquo;s build the future now.
+          </h2>
+          <p className={`${bodyClass} mb-10 max-w-[760px]`} style={{ color: '#544D5A' }}>
+            Over six weeks, we&rsquo;ll explore our individual visions, discover where they intersect, and start experimenting with what we
+            might create together.
+          </p>
+          <div className="mb-10 grid grid-cols-1 gap-5 md:grid-cols-3">
+            {MAYBES.map((item) => (
+              <div
+                key={item}
+                className="relative flex flex-col gap-3 overflow-hidden rounded-xl border px-7 py-8"
+                style={{ borderColor: '#D8D2DC', background: '#FDFAF4' }}
+              >
+                <span aria-hidden="true" className="absolute inset-x-0 top-0 h-[4px]" style={{ background: '#D99A22' }} />
+                <span className="text-[13px] font-semibold uppercase tracking-[0.16em]" style={{ ...DISPLAY, color: '#A96D0F' }}>
+                  Maybe we
+                </span>
+                <p className="m-0 text-[20px] leading-[1.4] font-light" style={{ ...DISPLAY, letterSpacing: '.01em', color: '#131114' }}>
+                  {item}
+                </p>
+              </div>
+            ))}
+          </div>
+          <p className="m-0 mb-3 text-[24px] leading-[1.3] font-light md:text-[30px]" style={{ ...DISPLAY, letterSpacing: '.01em', color: '#131114' }}>
+            The possibilities are open.
+          </p>
+          <p className={`${bodyClass} max-w-[760px]`} style={{ color: '#544D5A' }}>
+            We&rsquo;re not here to prescribe the future. We&rsquo;re here to explore what it could be, and start bringing it to life.
+          </p>
+        </div>
+      </section>
+
+      {/* Unlearning */}
+      <section className="px-6 py-16 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[760px]">
+          <Eyebrow>Why unlearning matters</Eyebrow>
+          <h2 className={`${h2Class} mb-8`} style={h2Style}>
+            We can&rsquo;t create something fundamentally different without unlearning.
+          </h2>
+          <div className="flex flex-col gap-5">
+            <p className={bodyClass} style={{ color: '#131114' }}>
+              It&rsquo;s easy to imagine a better world. It&rsquo;s much harder to actually build one.
+            </p>
+            <p className={bodyClass} style={{ color: '#544D5A' }}>
+              We carry so many assumptions about relationships, family, money, work, success, and what it means to be a good person.
+              Even when we want something different, we can find ourselves recreating the same patterns.
+            </p>
+            <p className={bodyClass} style={{ color: '#544D5A' }}>
+              As we experiment, we&rsquo;ll pay attention to the discomfort, fears, and old patterns that surface, and create space to
+              question them and work through them.
+            </p>
+          </div>
+          <div className="mt-10 border-l-4 py-2 pl-6" style={{ borderColor: '#D99A22' }}>
+            <p className="m-0 mb-3 text-[22px] leading-[1.3] font-light md:text-[28px]" style={{ ...DISPLAY, letterSpacing: '.01em', color: '#131114' }}>
+              We don&rsquo;t want to recreate the past with a fresh coat of paint.
+            </p>
+            <p className={bodyClass} style={{ color: '#544D5A' }}>
+              We want to discover what becomes possible when we let go of the assumptions that got us here.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* How we do it: the cycle */}
       <section id="how" className="px-6 py-16 md:px-8 md:py-24" style={{ background: '#FFFFFF' }}>
         <div className="mx-auto max-w-[1120px]">
           <div className="grid items-center gap-12 md:grid-cols-2 md:gap-[56px]">
             <div>
-              <Eyebrow>How it works</Eyebrow>
-              <h2 className="m-0 mb-6 text-[30px] leading-[1.1] font-light md:text-[40px] md:leading-[1.06]" style={{ ...DISPLAY, letterSpacing: '.02em', color: '#131114' }}>
-                You don&rsquo;t have to figure it all out before you begin
+              <Eyebrow>How we do it</Eyebrow>
+              <h2 className={`${h2Class} mb-6`} style={h2Style}>
+                The Empire of Light framework
               </h2>
-              <p className="m-0 mb-5 text-[17px] leading-[1.62] md:text-[18px]" style={{ color: '#544D5A' }}>
-                Together, we explore our visions for what&rsquo;s next, experiment with ways to start living into them now, navigate
-                the friction that comes with trying something new, and evolve our visions as we learn about ourselves and each other.
-              </p>
-              <p className="m-0 text-[17px] leading-[1.62] md:text-[18px]" style={{ color: '#544D5A' }}>
-                It&rsquo;s the same cycle I used to rebuild my own life, and the same one teams use in the Team Program. The group
-                matters here: watching other people move through their own visions, friction, and experiments widens what feels
-                possible for each of us.
+              <p className="m-0 text-[20px] leading-[1.5] font-semibold md:text-[22px]" style={{ ...DISPLAY, color: '#A96D0F' }}>
+                Reimagine &rarr; Do &rarr; Unlearn &rarr; Evolve
               </p>
             </div>
             <img
@@ -165,6 +223,10 @@ export default function NowWhatCohortPage() {
               </div>
             ))}
           </div>
+          <p className="mx-auto mt-12 mb-0 max-w-[700px] text-center text-[18px] leading-[1.65] md:text-[20px]" style={{ color: '#544D5A' }}>
+            The group is an integral part of this process. We learn from each other, discover unexpected alignment, and explore what might
+            be possible together.
+          </p>
         </div>
       </section>
 
@@ -191,9 +253,9 @@ export default function NowWhatCohortPage() {
                 ))}
               </ul>
               <div className="mt-8 border-t pt-7" style={{ borderColor: '#EDE9EF' }}>
-                <Eyebrow>Investment</Eyebrow>
+                <Eyebrow>January cohort</Eyebrow>
                 <div className="text-[32px] leading-[1.2] font-light md:text-[40px]" style={{ ...DISPLAY, letterSpacing: '.02em', color: '#131114' }}>
-                  $495 <span className="text-[16px] md:text-[18px]" style={{ color: '#544D5A' }}>per person</span>
+                  $250 <span className="text-[16px] md:text-[18px]" style={{ color: '#544D5A' }}>per person</span>
                 </div>
               </div>
             </div>
@@ -211,12 +273,15 @@ export default function NowWhatCohortPage() {
           }}
         />
         <div className="relative mx-auto max-w-[760px] text-center">
-          <h2 className="m-0 mb-6 text-[30px] leading-[1.1] font-light md:text-[46px] md:leading-[1.06]" style={{ ...DISPLAY, letterSpacing: '.02em', color: '#FBF7F2' }}>
-            If you&rsquo;re ready to stop forcing a life that doesn&rsquo;t fit, and start discovering what does
+          <h2 className="m-0 mb-6 text-[32px] leading-[1.1] font-light md:text-[48px] md:leading-[1.06]" style={{ ...DISPLAY, letterSpacing: '.02em', color: '#FBF7F2' }}>
+            Ready to build something different?
           </h2>
-          <p className="mx-auto mb-9 max-w-[560px] text-[17px] leading-[1.55] md:text-[19px]" style={{ color: 'rgba(251,247,242,.72)' }}>
-            This group is for you. Tell us a little about where you are, and we&rsquo;ll share details on the January cohort.
-          </p>
+          <div className="mx-auto mb-9 flex max-w-[580px] flex-col gap-4 text-[17px] leading-[1.55] md:text-[19px]" style={{ color: 'rgba(251,247,242,.72)' }}>
+            <p className="m-0">
+              If you&rsquo;re tired of trying to fit into a world that doesn&rsquo;t feel like yours, and curious what we might create
+              instead, I&rsquo;d love to hear from you.
+            </p>
+          </div>
           <div className="flex flex-wrap justify-center gap-3.5">
             <a href="#inquire" className="rounded-lg px-8 py-4 text-[15px] font-semibold" style={primaryButton({ boxShadow: '0 0 40px rgba(254,225,106,.28)' })}>
               Send an inquiry
@@ -232,24 +297,28 @@ export default function NowWhatCohortPage() {
               Book a conversation
             </a>
           </div>
-          <p className="mt-6 text-[14px]" style={{ color: 'rgba(251,247,242,.5)' }}>
-            Here with a team?{' '}
-            <Link to="/teams" style={{ color: '#FEE16A' }}>
-              Explore the Team Program &rarr;
-            </Link>
-            {' '}&middot;{' '}
-            <Link to="/living-proof" style={{ color: '#FEE16A' }}>
-              See where this came from &rarr;
-            </Link>
-          </p>
+          <div className="mt-8 flex flex-col gap-2 text-[14px]" style={{ color: 'rgba(251,247,242,.5)' }}>
+            <p className="m-0">
+              Here with a team?{' '}
+              <Link to="/teams" style={{ color: '#FEE16A' }}>
+                Explore the Team Program &rarr;
+              </Link>
+            </p>
+            <p className="m-0">
+              Curious about the ideas behind this?{' '}
+              <Link to="/living-proof" style={{ color: '#FEE16A' }}>
+                See where this came from &rarr;
+              </Link>
+            </p>
+          </div>
         </div>
       </section>
 
       <InquiryForm
         offer="cohort"
-        page="Now What? Cohort page"
-        heading="Interested? Send me a note"
-        intro="Tell me a little about where you are and I’ll send details on the January cohort."
+        page="Now What? New Earth Incubator page"
+        heading="Interested? Let’s talk."
+        intro="Tell me a little about what brought you here and I’ll share more about the January cohort."
         messageLabel="Anything you’d like me to know? (optional)"
       />
 

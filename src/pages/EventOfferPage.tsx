@@ -54,8 +54,8 @@ const OFFERS: {
       'Space to explore the friction, patterns, and discoveries that emerge',
       'A community of people navigating their own next chapters',
     ],
-    regular: '$495',
-    sale: '$396',
+    regular: '$250',
+    sale: '$200',
     unit: 'per person',
   },
   {

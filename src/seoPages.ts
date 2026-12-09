@@ -24,9 +24,9 @@ export const SEO_PAGES: Record<string, PageSeo> = {
       'A different way of running a team. Empire of Light helps teams unlock the collective intelligence already inside them: a facilitated engagement plus app for shared vision, aligned action, and processing friction together.',
   },
   '/now-what-cohort': {
-    title: 'Now What? Cohort | Empire of Light',
+    title: 'Now What? New Earth Incubator | Empire of Light',
     description:
-      'A six-week group experience for people navigating a major life change. Explore a vision for what\'s next, experiment with living into it, and work through the friction together.',
+      'What if we stopped trying to make the existing world work for us and started creating a better one? A six-week incubator to reimagine how we live, work, and care for one another, and start building it together.',
   },
   '/holiday-game': {
     title: 'Holiday Lights Game | Empire of Light',

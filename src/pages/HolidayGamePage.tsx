@@ -39,7 +39,7 @@ const OFFERS: Offer[] = [
     title: '20% off the January Now What? Cohort',
     body: 'Great if you’re experiencing some kind of quantum crumble or life shift and you want to figure out what’s next.',
     perk: 'Free sticker with sign-up',
-    price: '$495 → $396 per person',
+    price: '$250 → $200 per person',
     note: 'Your sticker is mailed once you sign up and pay for the program.',
     color: '#4FD1D9',
     sticker: true,
