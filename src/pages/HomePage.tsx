@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import logoMark from '../assets/logo-mark.png'
 import heartModel from '../assets/landing/heart-model.webp'
 import founderPhoto from '../assets/landing/founder-photo.jpg'
-import { HolidayBanner } from '../components/HolidayBanner'
 import { MarketingHeader } from '../components/MarketingHeader'
 import { MarketingFooter } from '../components/MarketingFooter'
 import { Seo } from '../components/Seo'
@@ -32,9 +31,8 @@ export default function HomePage() {
       <Seo path="/" />
       <MarketingHeader />
 
-      {/* Seasonal: holiday lights game announcement + snow. The AI Week banner this replaced is still available at /event/ai-week. */}
+      {/* Seasonal: snow, which turns itself off on January 1 (see Snowfall). The holiday banner is gone; the AI Week banner it replaced is still available at /event/ai-week. */}
       <Snowfall />
-      <HolidayBanner />
 
       {/* Hero */}
       <section className="relative overflow-hidden px-6 py-24 md:px-8 md:py-[120px]" style={{ background: '#000000' }}>

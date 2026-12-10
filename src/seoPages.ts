@@ -26,7 +26,8 @@ export const SEO_PAGES: Record<string, PageSeo> = {
   '/now-what-cohort': {
     title: 'Now What? New Earth Incubator | Empire of Light',
     description:
-      'What if we stopped trying to make the existing world work for us and started creating a better one? A six-week incubator to reimagine how we live, work, and care for one another, and start building it together.',
+      'What if we stopped trying to make the existing world work for us and started creating a better one? A six-week online incubator, starting in January.',
+    image: '/og-cohort.png',
   },
   '/holiday-game': {
     title: 'Holiday Lights Game | Empire of Light',
