@@ -39,3 +39,127 @@ body {
     animation: none !important;
   }
 }
+
+/* Now What? New Earth Incubator page: playful art-market style (labels, rays, bobbing doodles). Ported from the Claude Design export. */
+.nw a:hover {
+  color: inherit;
+}
+.nw .nw-lab {
+  background: #000;
+  color: #fff;
+  padding: 0.4em 0.46em 0.2em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.nw .nw-lab.nw-big {
+  padding: 0.26em 0.34em 0.06em;
+}
+.nw .nw-goo {
+  filter: url(#nw-goo);
+}
+.nw .nw-rays {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  width: 2600px;
+  height: 2600px;
+  margin: -1300px 0 0 -1300px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(rgba(255, 255, 255, 0.42) 0deg 7.5deg, rgba(255, 255, 255, 0) 7.5deg 15deg);
+  animation: nw-spin 140s linear infinite;
+  pointer-events: none;
+}
+.nw .nw-spin {
+  animation: nw-spin 40s linear infinite;
+}
+.nw .nw-bob {
+  animation: nw-bob 3.6s ease-in-out infinite;
+}
+.nw .nw-bob.nw-slow {
+  animation-duration: 6s;
+}
+.nw .nw-stk {
+  animation: nw-bob 3.4s ease-in-out infinite;
+}
+.nw .nw-beat {
+  transform-origin: 300px 260px;
+  animation: nw-beat 2.4s ease-in-out infinite;
+}
+.nw .nw-grow {
+  transform-origin: 640px 400px;
+  animation: nw-grow 5s ease-in-out infinite;
+}
+.nw .nw-jig {
+  transform-origin: 40% 100%;
+  animation: nw-jig 3s ease-in-out infinite;
+}
+.nw .nw-pop {
+  transition: transform 0.18s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+.nw .nw-pop:hover {
+  transform: scale(1.06) rotate(-1.5deg);
+}
+.nw .nw-card {
+  transition: transform 0.25s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+.nw .nw-card:hover {
+  transform: rotate(0deg) scale(1.03) !important;
+}
+.nw a:focus-visible,
+.nw button:focus-visible,
+.nw input:focus-visible,
+.nw textarea:focus-visible {
+  outline: 4px solid #b0208f;
+  outline-offset: 3px;
+}
+@keyframes nw-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes nw-bob {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+@keyframes nw-beat {
+  0%,
+  30%,
+  100% {
+    transform: scale(1);
+  }
+  12% {
+    transform: scale(1.035);
+  }
+  22% {
+    transform: scale(0.99);
+  }
+}
+@keyframes nw-grow {
+  50% {
+    transform: scale(1.07);
+  }
+}
+@keyframes nw-jig {
+  0%,
+  60%,
+  100% {
+    transform: rotate(0);
+  }
+  66%,
+  78% {
+    transform: rotate(-3deg);
+  }
+  72%,
+  84% {
+    transform: rotate(3deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nw *,
+  .nw *::before,
+  .nw *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
