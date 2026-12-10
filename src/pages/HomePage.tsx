@@ -18,9 +18,9 @@ const PATHS = [
   },
   {
     eyebrow: 'For individuals',
-    title: 'Now What? Cohort',
-    body: 'A six-week group experience for people in the middle of a big life change: a late neurodivergence discovery, the end of a marriage, a life that no longer feels like yours. Explore a vision for what’s next, try it on, and work through what comes up, together.',
-    cta: 'Explore the Now What? Cohort',
+    title: 'Now What? New Earth Incubator',
+    body: 'What if we stopped trying to make the existing world work for us and started creating a better one? A six-week online incubator for people who are ready to reimagine how they want to live, work, and care for one another, and start building it together.',
+    cta: 'Explore the New Earth Incubator',
     to: '/now-what-cohort',
   },
 ]
