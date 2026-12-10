@@ -93,8 +93,6 @@ export function SunBullet(props: P) {
   )
 }
 
-export const WEEK_SUNS = [Sun1, Sun2, Sun3, Sun4, Sun5, Sun6]
-
 export function GooFilter() {
   return (
     <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><defs><filter id="nw-goo" x="-5%" y="-5%" width="110%" height="110%" colorInterpolationFilters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b" /><feColorMatrix in="b" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 22 -10" result="g" /><feComposite in="SourceGraphic" in2="g" operator="atop" /></filter></defs></svg>

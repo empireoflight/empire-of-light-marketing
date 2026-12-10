@@ -15,10 +15,17 @@ import {
   IconSprout,
   IconTogether,
   Starburst,
+  Sun1,
+  Sun2,
+  Sun3,
+  Sun4,
+  Sun5,
+  Sun6,
   SunBullet,
   Sundae,
-  WEEK_SUNS,
 } from './nowWhatArt'
+
+const WEEK_SUNS = [Sun1, Sun2, Sun3, Sun4, Sun5, Sun6]
 
 const GRADIENT = 'linear-gradient(90deg,#FFF6AD 0%,#FFD0D3 50%,#FFA9F8 100%)'
 const YELLOW = '#FFF6AD'

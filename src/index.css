@@ -5,22 +5,6 @@ body {
   margin: 0;
 }
 
-/* Seasonal: holiday snowfall. Remove with the Snowfall component after the holidays. */
-@keyframes eol-snow-fall {
-  0% {
-    transform: translate3d(0, -8vh, 0) rotate(0deg);
-  }
-  100% {
-    transform: translate3d(var(--eol-drift, 40px), 108vh, 0) rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .eol-snowflake {
-    display: none;
-  }
-}
-
 /* Holiday lights game: offer pegs pulse once the board settles. */
 @keyframes eol-peg-pulse {
   0%,

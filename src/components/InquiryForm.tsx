@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { track } from '@vercel/analytics'
 import { EmailListCheckbox } from './EmailListCheckbox'
@@ -39,7 +39,7 @@ interface InquiryFormProps {
   successMessage?: string
   /** "playful" is the black-card, rays-and-doodles look used on the New Earth Incubator page. */
   variant?: 'default' | 'playful'
-  /** Playful only: a doodle that sits on top of the form card. */
+  /** A doodle that peeks over the top edge of the form (puts the form in a white card in the default look). */
   illustration?: ReactNode
   /** Playful only: text to drop into the message box. Pass a new `nonce` each time to overwrite what's there. */
   prefill?: { text: string; nonce: number }
@@ -76,9 +76,12 @@ export function InquiryForm({
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
 
-  useEffect(() => {
-    if (prefill?.text) setForm((f) => ({ ...f, message: prefill.text }))
-  }, [prefill?.nonce, prefill?.text])
+  // When the page hands over a new prefill (a new nonce), drop it into the message box.
+  const [seenPrefill, setSeenPrefill] = useState(prefill?.nonce ?? 0)
+  if (prefill && prefill.nonce !== seenPrefill) {
+    setSeenPrefill(prefill.nonce)
+    if (prefill.text) setForm((f) => ({ ...f, message: prefill.text }))
+  }
 
   const set = (field: keyof typeof form) => (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setForm((f) => ({ ...f, [field]: e.target.value }))
@@ -205,6 +208,8 @@ export function InquiryForm({
           {intro}
         </p>
 
+        <div className="relative" style={illustration ? { marginTop: 150 } : undefined}>
+          {illustration && <div style={{ position: 'absolute', right: 20, bottom: 'calc(100% - 6px)', width: 230 }}>{illustration}</div>}
         {status === 'success' ? (
           <div className="rounded-2xl border p-6" style={{ background: '#FFFFFF', borderColor: '#D8D2DC' }}>
             <p className="m-0 text-[16px] leading-[1.6]" style={{ color: '#131114' }}>
@@ -212,7 +217,11 @@ export function InquiryForm({
             </p>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+          <form
+            onSubmit={handleSubmit}
+            className="relative flex flex-col gap-5"
+            style={illustration ? { background: '#FFFFFF', border: '1px solid #D8D2DC', borderRadius: 16, padding: 32 } : undefined}
+          >
             <div>
               <label style={labelStyle} htmlFor={`inquiry-name-${offer}`}>
                 Name
@@ -260,6 +269,7 @@ export function InquiryForm({
             </button>
           </form>
         )}
+        </div>
       </div>
     </section>
   )
