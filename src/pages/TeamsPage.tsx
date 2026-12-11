@@ -47,6 +47,9 @@ export default function TeamsPage() {
               <p style={{ margin: "0 0 36px", maxWidth: "560px", fontSize: "20px", lineHeight: "1.62", color: "#131114" }}>
                 Empire of Light helps teams develop a shared vision, move towards it, navigate the friction that emerges, and evolve as they learn. Unlock the collective intelligence already on your team.
               </p>
+              <p style={{ margin: "-20px 0 36px", fontSize: "18px", lineHeight: "1.5", fontWeight: "600", color: "#131114" }}>
+                We help you establish the rhythm, and the app keeps it going.
+              </p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: "14px" }}>
                 <a className="b" href="#inquire" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", background: "#131114", color: "#FBF7F2", border: "1px solid #131114" }}>
                   Send an inquiry
@@ -124,23 +127,6 @@ export default function TeamsPage() {
             </div>
           </div>
         </section>
-        <section id="how" style={{ background: "#000", padding: "80px 24px", position: "relative" }}>
-          <div style={{ maxWidth: "860px", margin: "0 auto", width: "100%", position: "relative" }}>
-            <div style={{ textAlign: "center" }}>
-              <p style={{ margin: "0 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#FEE16A" }}>
-                Watch the overview
-              </p>
-            </div>
-            <video
-              controls
-              preload="metadata"
-              poster="/video/eol-explainer-poster.jpg"
-              style={{ display: "block", width: "100%", borderRadius: "16px", boxShadow: "0 0 60px rgba(254,225,106,.22)" }}
-            >
-              <source src="/video/eol-explainer.mp4" type="video/mp4" />
-            </video>
-          </div>
-        </section>
         <section style={{ background: "#FDFAF4", padding: "clamp(56px,6vw,80px) 24px clamp(56px,6vw,80px)", position: "relative" }}>
           <div style={{ maxWidth: "840px", margin: "0 auto", width: "100%", position: "relative" }}>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
@@ -215,12 +201,29 @@ export default function TeamsPage() {
                 </span>
               </button>
               <p style={{ margin: "32px 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(22px,2.35vw,30px)", lineHeight: "1.35", letterSpacing: ".02em" }}>
-                An octopus has nine brains: one in its head, and one in each arm. Imagine them not being in sync. Trying to camouflage against the reef, it ends up flashing through seven different colors at once, broadcasting exactly the confusion it’s trying to hide. This is how most teams operate.
+                An octopus has a central brain, plus clusters of neurons in each of its eight arms. Imagine them out of sync: trying to blend into the reef, it flashes clashing colors, broadcasting the very confusion it’s trying to hide. This is how most teams operate.
               </p>
               <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
                 Empire of Light is the rhythm — and the app — that helps a team tap into its collective intelligence, get its arms working from the same signal, and move together toward something they actually want to create.
               </p>
             </div>
+          </div>
+        </section>
+        <section style={{ background: "#000", padding: "72px 24px", position: "relative" }}>
+          <div style={{ maxWidth: "860px", margin: "0 auto", width: "100%", position: "relative" }}>
+            <div style={{ textAlign: "center" }}>
+              <p style={{ margin: "0 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#FEE16A" }}>
+                Watch the overview
+              </p>
+            </div>
+            <video
+              controls
+              preload="metadata"
+              poster="/video/eol-explainer-poster.jpg"
+              style={{ display: "block", width: "100%", borderRadius: "16px", boxShadow: "0 0 60px rgba(254,225,106,.22)" }}
+            >
+              <source src="/video/eol-explainer.mp4" type="video/mp4" />
+            </video>
           </div>
         </section>
         <section style={{ background: "#fff", padding: "clamp(40px,5vw,64px) clamp(20px,2.5vw,32px)", position: "relative" }}>
@@ -252,7 +255,7 @@ export default function TeamsPage() {
               <p style={{ margin: "0", maxWidth: "640px", fontSize: "18px", lineHeight: "1.62", color: "#131114" }}>
                 Great for annual planning, team kicking off a new strategy, initiative, or direction, and brand-new teams in formation.
               </p>
-              <ol style={{ margin: "8px 0", padding: "0", width: "100%", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,210px),1fr))", gap: "20px" }}>
+              <ol style={{ margin: "8px 0", padding: "0", width: "100%", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,300px),1fr))", gap: "28px", maxWidth: "900px" }}>
                 <li className="card" style={{ listStyle: "none", transform: "rotate(-1.5deg)", border: "3px solid #fff", borderRadius: "16px", overflow: "hidden" }}>
                   <img src={teamStep1} alt="Step 1: Connect with each other. App screens show a team bio card and a one-minute Shake it off exercise." style={{ display: "block", width: "100%", height: "auto" }} />
                 </li>
@@ -269,141 +272,6 @@ export default function TeamsPage() {
               <a className="b" href="#inquire" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", background: "#CC973F", color: "#1A120B", boxShadow: "0 0 40px rgba(0,0,0,0)", border: "1px solid #CC973F" }}>
                 Send an inquiry
               </a>
-            </div>
-          </div>
-        </section>
-        <section style={{ background: "#fff", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
-          <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
-            <p style={{ margin: "0 0 20px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#A96D0F" }}>
-              Why this is different
-            </p>
-            <h2 style={{ margin: "0 0 48px", maxWidth: "900px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(31px,3.44vw,44px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#131114", textWrap: "pretty" }}>
-              What if we made a project management system rooted in unconditional love?
-            </h2>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,380px),1fr))", gap: "56px", alignItems: "center" }}>
-              <div>
-                <p style={{ margin: "0 0 20px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
-                  Most teams run on fear. Get the results or else. Ship this thing. This is so limiting when it comes to creating value for customers and creating a good environment for your team. Empire of Light focuses on making the whole team organism better. Results aren’t ignored. They feed back into the system, helping the team understand what to change and where to go next.
-                </p>
-                <ul style={{ margin: "4px 0 24px", padding: "0", display: "flex", flexWrap: "wrap", gap: "12px 10px", justifyContent: "flex-start" }}>
-                  <li style={{ listStyle: "none", transform: "rotate(-3deg)" }}>
-                    <span className="stk" style={{ display: "inline-block", animationDelay: "-0.00s", background: "#000", color: "#FFF6AD", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
-                      Reimagine.
-                    </span>
-                  </li>
-                  <li style={{ listStyle: "none", transform: "rotate(2deg)" }}>
-                    <span className="stk" style={{ display: "inline-block", animationDelay: "-0.43s", background: "#000", color: "#fff", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
-                      Do.
-                    </span>
-                  </li>
-                  <li style={{ listStyle: "none", transform: "rotate(-1.5deg)" }}>
-                    <span className="stk" style={{ display: "inline-block", animationDelay: "-0.86s", background: "#000", color: "#FFA9F8", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
-                      Unlearn.
-                    </span>
-                  </li>
-                  <li style={{ listStyle: "none", transform: "rotate(3deg)" }}>
-                    <span className="stk" style={{ display: "inline-block", animationDelay: "-1.29s", background: "#000", color: "#FFF6AD", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
-                      Evolve.
-                    </span>
-                  </li>
-                  <li style={{ listStyle: "none", transform: "rotate(-2deg)" }}>
-                    <span className="stk" style={{ display: "inline-block", animationDelay: "-1.72s", background: "#000", color: "#fff", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
-                      Repeat.
-                    </span>
-                  </li>
-                </ul>
-                <p style={{ margin: "0 0 20px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
-                  Most tools ask a team to report on how it’s doing, after the fact. This gives the team a shared vision, a way to move on it, a way to work through the friction that shows up, and a way to keep evolving together. A rhythm the team owns, rather than something handed down from above.
-                </p>
-                <Link to="/thesis" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "14px", letterSpacing: ".1em", textTransform: "uppercase", color: "#131114", textDecoration: "none", padding: "8px 0", display: "inline-block" }}>
-                  Read the full thesis →
-                </Link>
-              </div>
-              <svg viewBox="0 0 750 549" width="100%" style={{ display: "block", borderRadius: "16px" }} role="img" aria-label="A heart model for collective transformation: Reimagine, Do, Unlearn, Evolve, in a continuous loop">
-                <defs>
-                  <linearGradient id="hg">
-                    <stop offset="0" stopColor="#FFF6AD" />
-                    <stop offset=".5" stopColor="#FFD0D3" />
-                    <stop offset="1" stopColor="#F3ABF5" />
-                  </linearGradient>
-                </defs>
-                <rect width="750" height="549" fill="url(#hg)" />
-                <text x="375" y="60" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="23" letterSpacing=".4" fill="#000">
-                  A HEART MODEL FOR COLLECTIVE TRANSFORMATION
-                </text>
-                <g transform="translate(75 55)">
-                  <path d="M300 150C270 80 190 50 130 95C70 140 80 230 130 290L300 450L470 290C520 230 530 140 470 95C410 50 330 80 300 150Z" fill="#EBEB85" stroke="#000" strokeWidth="6" strokeLinejoin="round" />
-                  <g>
-                    <animateMotion dur="11s" repeatCount="indefinite" path="M300 150C330 80 410 50 470 95C530 140 520 230 470 290L300 450L130 290C80 230 70 140 130 95C190 50 270 80 300 150Z" />
-                    <circle r="17" fill="#FFF6AD" stroke="#000" strokeWidth="3.500" />
-                    <circle cx="-5" cy="-3" r="2.500" />
-                    <circle cx="5" cy="-3" r="2.500" />
-                    <path d="M-6 4q6 6 12 0" fill="none" stroke="#000" strokeWidth="2.500" strokeLinecap="round">
-                      <animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.32;.42;.6;.72;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-6 4q6 6 12 0;M-6 4q6 6 12 0;M-6 7q6 -6 12 0;M-6 7q6 -6 12 0;M-6 4q6 6 12 0;M-6 4q6 6 12 0" />
-                    </path>
-                  </g>
-                  <path transform="translate(140 88) rotate(-28)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <path transform="translate(497 122) rotate(58)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <path transform="translate(400 356) rotate(136)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <path transform="translate(200 356) rotate(-136)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <rect x="205.0" y="124" width="190" height="52" rx="10" fill="#fff" />
-                  <text x="300" y="160" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    REIMAGINE
-                  </text>
-                  <rect x="466.0" y="206" width="84" height="52" rx="10" fill="#fff" />
-                  <text x="508" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    DO
-                  </text>
-                  <rect x="215.0" y="412" width="170" height="52" rx="10" fill="#fff" />
-                  <text x="300" y="448" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    UNLEARN
-                  </text>
-                  <rect x="17.0" y="206" width="150" height="52" rx="10" fill="#fff" />
-                  <text x="92" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    EVOLVE
-                  </text>
-                </g>
-              </svg>
-            </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,270px),1fr))", gap: "20px", marginTop: "64px" }}>
-              <div className="card" style={{ transform: "rotate(-1.2deg)", background: "#fff", border: "1px solid #D8D2DC", borderRadius: "12px", padding: "28px" }}>
-                <svg className="bob" style={{ display: "block", margin: "0 0 14px", animationDelay: "-0.0s" }} viewBox="0 0 100 100" width="56" height="56" stroke="#131114" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M50 84C20 62 10 46 18 30c8-14 26-10 32 4 6-14 24-18 32-4 8 16-2 32-32 54z" fill="#FFA9F8" />
-                  <path d="M40 56q10 9 20 0" fill="none" />
-                </svg>
-                <h3 style={{ margin: "0 0 12px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "21px", lineHeight: "1.25" }}>
-                  Heart-centered
-                </h3>
-                <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                  We start from the assumption that everyone is doing their best with what they have. Nothing here is scored, ranked, or kept as a performance record, so people can be honest without it being held against them.
-                </p>
-              </div>
-              <div className="card" style={{ transform: "rotate(1deg)", background: "#fff", border: "1px solid #D8D2DC", borderRadius: "12px", padding: "28px" }}>
-                <svg className="bob" style={{ display: "block", margin: "0 0 14px", animationDelay: "-0.8s" }} viewBox="0 0 100 100" width="56" height="56" stroke="#131114" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M6 50q44-58 88 0q-44 58-88 0z" fill="#fff" />
-                  <circle cx="50" cy="50" r="18" fill="#FFF6AD" />
-                  <circle cx="50" cy="50" r="6" fill="#000" />
-                </svg>
-                <h3 style={{ margin: "0 0 12px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "21px", lineHeight: "1.25" }}>
-                  Transparent by design
-                </h3>
-                <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                  Every question tells you who will see your answer before you type it. Nothing is collected quietly, and nothing gets reported behind the team’s back.
-                </p>
-              </div>
-              <div className="card" style={{ transform: "rotate(-0.8deg)", background: "#fff", border: "1px solid #D8D2DC", borderRadius: "12px", padding: "28px" }}>
-                <svg className="bob" style={{ display: "block", margin: "0 0 14px", animationDelay: "-1.6s" }} viewBox="0 0 100 100" width="56" height="56" stroke="#131114" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <rect x="12" y="20" width="76" height="66" rx="10" fill="#fff" />
-                  <path d="M12 40h76M32 10v18M68 10v18" fill="none" />
-                  <path d="M34 62l12 12 22-24" fill="none" />
-                </svg>
-                <h3 style={{ margin: "0 0 12px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "21px", lineHeight: "1.25" }}>
-                  Inside the work, not beside it
-                </h3>
-                <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                  A typical engagement survey runs twice a year and ends up as a slide. This runs weekly, built around the vision your team is already working toward, so whatever surfaces gets used that same week.
-                </p>
-              </div>
             </div>
           </div>
         </section>
@@ -544,38 +412,6 @@ export default function TeamsPage() {
                         <circle cx="65" cy="42" r="5.5" />
                       </svg>
                       <span style={{ flex: "1 1 130px" }}>
-                        Work is kept hidden or in silos.
-                      </span>
-                    </div>
-                  </td>
-                  <td style={{ borderTop: "1px solid #D8D2DC", borderLeft: "1px solid #D8D2DC", background: "#fff", color: "#131114", padding: "18px clamp(12px,1.9vw,24px)", fontSize: "16px", lineHeight: "1.5" }}>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", alignItems: "center" }}>
-                      <svg viewBox="0 0 100 100" width="38" height="38" style={{ flex: "none", display: "block" }} aria-hidden="true">
-                        <g stroke="#000" strokeWidth="5" strokeLinecap="round">
-                          <circle cx="50" cy="50" r="45" fill="#FFE16A" />
-                          <path d="M30 58q20 20 40 0" fill="none" />
-                        </g>
-                        <circle cx="35" cy="42" r="5.5" />
-                        <circle cx="65" cy="42" r="5.5" />
-                      </svg>
-                      <span style={{ flex: "1 1 130px" }}>
-                        Work is visible across the team, so nothing gets duplicated, blocked, or dropped.
-                      </span>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td style={{ borderTop: "1px solid #D8D2DC", background: "#fff", color: "#544D5A", padding: "18px clamp(12px,1.9vw,24px)", fontSize: "16px", lineHeight: "1.5" }}>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", alignItems: "center" }}>
-                      <svg viewBox="0 0 100 100" width="38" height="38" style={{ flex: "none", display: "block" }} aria-hidden="true">
-                        <g stroke="#000" strokeWidth="5" strokeLinecap="round">
-                          <circle cx="50" cy="50" r="45" fill="#E4E0E7" />
-                          <path d="M34 68q16-14 32 0" fill="none" />
-                        </g>
-                        <circle cx="35" cy="42" r="5.5" />
-                        <circle cx="65" cy="42" r="5.5" />
-                      </svg>
-                      <span style={{ flex: "1 1 130px" }}>
                         Role and scope friction goes unspoken until it blows up.
                       </span>
                     </div>
@@ -592,38 +428,6 @@ export default function TeamsPage() {
                       </svg>
                       <span style={{ flex: "1 1 130px" }}>
                         Friction gets surfaced and resolved early, before it costs a deadline or a hire.
-                      </span>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td style={{ borderTop: "1px solid #D8D2DC", background: "#fff", color: "#544D5A", padding: "18px clamp(12px,1.9vw,24px)", fontSize: "16px", lineHeight: "1.5" }}>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", alignItems: "center" }}>
-                      <svg viewBox="0 0 100 100" width="38" height="38" style={{ flex: "none", display: "block" }} aria-hidden="true">
-                        <g stroke="#000" strokeWidth="5" strokeLinecap="round">
-                          <circle cx="50" cy="50" r="45" fill="#E4E0E7" />
-                          <path d="M34 68q16-14 32 0" fill="none" />
-                        </g>
-                        <circle cx="35" cy="42" r="5.5" />
-                        <circle cx="65" cy="42" r="5.5" />
-                      </svg>
-                      <span style={{ flex: "1 1 130px" }}>
-                        Team members are fatigued by the AI landscape.
-                      </span>
-                    </div>
-                  </td>
-                  <td style={{ borderTop: "1px solid #D8D2DC", borderLeft: "1px solid #D8D2DC", background: "#fff", color: "#131114", padding: "18px clamp(12px,1.9vw,24px)", fontSize: "16px", lineHeight: "1.5" }}>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", alignItems: "center" }}>
-                      <svg viewBox="0 0 100 100" width="38" height="38" style={{ flex: "none", display: "block" }} aria-hidden="true">
-                        <g stroke="#000" strokeWidth="5" strokeLinecap="round">
-                          <circle cx="50" cy="50" r="45" fill="#FFE16A" />
-                          <path d="M30 58q20 20 40 0" fill="none" />
-                        </g>
-                        <circle cx="35" cy="42" r="5.5" />
-                        <circle cx="65" cy="42" r="5.5" />
-                      </svg>
-                      <span style={{ flex: "1 1 130px" }}>
-                        Team members bring real energy to the work, and it shows up in the output.
                       </span>
                     </div>
                   </td>
@@ -811,10 +615,10 @@ export default function TeamsPage() {
                     Everyone answers first. Then you see where you actually agree.
                   </h3>
                   <p style={{ margin: "0 0 16px", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                    Each person completes the vision questionnaire on their own, so the loudest voice in the room isn’t automatically the vision. The app synthesizes the responses and flags where the team is already aligned, and where it quietly isn’t.
+                    Each person answers the vision questions on their own, so the loudest voice isn’t automatically the vision. The app flags where the team is aligned, and where it quietly isn’t.
                   </p>
                   <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                    Together, we co-create a vision that’s more ambitious than we could have envisioned alone. We turn the disconnect into an expanded view of the problem and co-create an aligned path forward.
+                    Together, we turn the disconnect into a bigger view of the problem and a vision more ambitious than anyone could reach alone.
                   </p>
                 </div>
                 <div className="card" style={{ transform: "rotate(-1.5deg)", order: "2", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff" }}>
@@ -830,10 +634,10 @@ export default function TeamsPage() {
                     Process the friction first, then have the conversation
                   </h3>
                   <p style={{ margin: "0 0 16px", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                    When something is grinding, you work through it alone in the app first: what happened, what you’re actually feeling, what you need. None of it is shared while you’re still figuring out what you think.
+                    When something is grinding, you work through it alone in the app first: what happened, what you feel, what you need. Nothing is shared while you’re still figuring it out.
                   </p>
                   <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                    Once everyone involved has done that, the app generates a discussion guide built from all sides. The friction becomes material for an actual conversation, instead of something everyone quietly works around.
+                    Then the app builds a discussion guide from all sides, so the friction becomes a real conversation instead of something everyone works around.
                   </p>
                 </div>
                 <div className="card" style={{ transform: "rotate(1.5deg)", order: "1", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff" }}>
@@ -849,10 +653,10 @@ export default function TeamsPage() {
                     A weekly read on what’s giving energy and what’s draining it
                   </h3>
                   <p style={{ margin: "0 0 16px", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                    A few questions, a few minutes, once a week: what felt energizing, and what felt heavy, confusing, or repetitive.
+                    A few minutes once a week: what gave you energy, and what felt heavy or draining.
                   </p>
                   <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                    The evolve rollup turns those weekly answers into a pattern the team can act on for the next cycle. The team sees it directly. It isn’t collected for the leader to review privately.
+                    The evolve rollup turns those answers into patterns the whole team can act on, not a report for the leader to review privately.
                   </p>
                 </div>
                 <div className="card" style={{ transform: "rotate(-1deg)", order: "2", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff" }}>
@@ -868,7 +672,7 @@ export default function TeamsPage() {
                 People tell the truth when they have the psychological safety to do so
               </h3>
               <p style={{ margin: "0 0 24px", maxWidth: "720px", fontSize: "16.5px", lineHeight: "1.62", color: "#544D5A" }}>
-                Every data point above has an assigned privacy tier, made visible to you in the app so you know exactly who will see it before you write a word.
+                Every answer is labeled, so you know exactly who will see it before you write a word.
               </p>
               <ul style={{ margin: "0", padding: "0", display: "flex", flexWrap: "wrap", gap: "12px" }}>
                 <li style={{ listStyle: "none", display: "flex", gap: "10px", alignItems: "center", background: "#131114", color: "#FBF7F2", borderRadius: "99px", padding: "12px 22px", fontSize: "15px", fontWeight: "500" }}>
@@ -892,6 +696,141 @@ export default function TeamsPage() {
                   Tier 4 · Team shared
                 </li>
               </ul>
+            </div>
+          </div>
+        </section>
+        <section style={{ background: "linear-gradient(90deg,#FFF6AD 0%,#FFD0D3 50%,#FFA9F8 100%)", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
+          <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
+            <p style={{ margin: "0 0 20px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#A96D0F" }}>
+              Why this is different
+            </p>
+            <h2 style={{ margin: "0 0 48px", maxWidth: "900px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(31px,3.44vw,44px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#131114", textWrap: "pretty" }}>
+              What if the way we work together was rooted in unconditional love?
+            </h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,380px),1fr))", gap: "56px", alignItems: "center" }}>
+              <div>
+                <p style={{ margin: "0 0 20px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Even well-intentioned teams are often shaped by systems built around pressure, performance, and control. That limits the value you can create for customers and the environment you create for your team.
+                </p>
+                <p style={{ margin: "0 0 20px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Empire of Light focuses on making the whole team organism better. Results are feedback, not the compass: they show the team what to change and where to go next. A rhythm the team owns, rather than something handed down from above.
+                </p>
+                <ul style={{ margin: "4px 0 24px", padding: "0", display: "flex", flexWrap: "wrap", gap: "12px 10px", justifyContent: "flex-start" }}>
+                  <li style={{ listStyle: "none", transform: "rotate(-3deg)" }}>
+                    <span className="stk" style={{ display: "inline-block", animationDelay: "-0.00s", background: "#000", color: "#FFF6AD", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
+                      Reimagine.
+                    </span>
+                  </li>
+                  <li style={{ listStyle: "none", transform: "rotate(2deg)" }}>
+                    <span className="stk" style={{ display: "inline-block", animationDelay: "-0.43s", background: "#000", color: "#fff", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
+                      Do.
+                    </span>
+                  </li>
+                  <li style={{ listStyle: "none", transform: "rotate(-1.5deg)" }}>
+                    <span className="stk" style={{ display: "inline-block", animationDelay: "-0.86s", background: "#000", color: "#FFA9F8", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
+                      Unlearn.
+                    </span>
+                  </li>
+                  <li style={{ listStyle: "none", transform: "rotate(3deg)" }}>
+                    <span className="stk" style={{ display: "inline-block", animationDelay: "-1.29s", background: "#000", color: "#FFF6AD", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
+                      Evolve.
+                    </span>
+                  </li>
+                  <li style={{ listStyle: "none", transform: "rotate(-2deg)" }}>
+                    <span className="stk" style={{ display: "inline-block", animationDelay: "-1.72s", background: "#000", color: "#fff", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", textTransform: "uppercase", fontSize: "17px", lineHeight: "1", padding: "11px 13px 7px", borderRadius: "10px" }}>
+                      Repeat.
+                    </span>
+                  </li>
+                </ul>
+                <Link to="/thesis" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "14px", letterSpacing: ".1em", textTransform: "uppercase", color: "#131114", textDecoration: "none", padding: "8px 0", display: "inline-block" }}>
+                  Read the full thesis →
+                </Link>
+              </div>
+              <svg viewBox="0 0 750 549" width="100%" style={{ display: "block", borderRadius: "16px" }} role="img" aria-label="A heart model for collective transformation: Reimagine, Do, Unlearn, Evolve, in a continuous loop">
+                <defs>
+                  <linearGradient id="hg">
+                    <stop offset="0" stopColor="#FFF6AD" />
+                    <stop offset=".5" stopColor="#FFD0D3" />
+                    <stop offset="1" stopColor="#F3ABF5" />
+                  </linearGradient>
+                </defs>
+                <rect width="750" height="549" fill="url(#hg)" />
+                <text x="375" y="60" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="23" letterSpacing=".4" fill="#000">
+                  A HEART MODEL FOR COLLECTIVE TRANSFORMATION
+                </text>
+                <g transform="translate(75 55)">
+                  <path d="M300 150C270 80 190 50 130 95C70 140 80 230 130 290L300 450L470 290C520 230 530 140 470 95C410 50 330 80 300 150Z" fill="#EBEB85" stroke="#000" strokeWidth="6" strokeLinejoin="round" />
+                  <g>
+                    <animateMotion dur="11s" repeatCount="indefinite" path="M300 150C330 80 410 50 470 95C530 140 520 230 470 290L300 450L130 290C80 230 70 140 130 95C190 50 270 80 300 150Z" />
+                    <circle r="17" fill="#FFF6AD" stroke="#000" strokeWidth="3.500" />
+                    <circle cx="-5" cy="-3" r="2.500" />
+                    <circle cx="5" cy="-3" r="2.500" />
+                    <path d="M-6 4q6 6 12 0" fill="none" stroke="#000" strokeWidth="2.500" strokeLinecap="round">
+                      <animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.32;.42;.6;.72;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-6 4q6 6 12 0;M-6 4q6 6 12 0;M-6 7q6 -6 12 0;M-6 7q6 -6 12 0;M-6 4q6 6 12 0;M-6 4q6 6 12 0" />
+                    </path>
+                  </g>
+                  <path transform="translate(140 88) rotate(-28)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <path transform="translate(497 122) rotate(58)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <path transform="translate(400 356) rotate(136)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <path transform="translate(200 356) rotate(-136)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <rect x="205.0" y="124" width="190" height="52" rx="10" fill="#fff" />
+                  <text x="300" y="160" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    REIMAGINE
+                  </text>
+                  <rect x="466.0" y="206" width="84" height="52" rx="10" fill="#fff" />
+                  <text x="508" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    DO
+                  </text>
+                  <rect x="215.0" y="412" width="170" height="52" rx="10" fill="#fff" />
+                  <text x="300" y="448" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    UNLEARN
+                  </text>
+                  <rect x="17.0" y="206" width="150" height="52" rx="10" fill="#fff" />
+                  <text x="92" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    EVOLVE
+                  </text>
+                </g>
+              </svg>
+            </div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,270px),1fr))", gap: "20px", marginTop: "64px" }}>
+              <div className="card" style={{ transform: "rotate(-1.2deg)", background: "#fff", border: "1px solid #D8D2DC", borderRadius: "12px", padding: "28px" }}>
+                <svg className="bob" style={{ display: "block", margin: "0 0 14px", animationDelay: "-0.0s" }} viewBox="0 0 100 100" width="56" height="56" stroke="#131114" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M50 84C20 62 10 46 18 30c8-14 26-10 32 4 6-14 24-18 32-4 8 16-2 32-32 54z" fill="#FFA9F8" />
+                  <path d="M40 56q10 9 20 0" fill="none" />
+                </svg>
+                <h3 style={{ margin: "0 0 12px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "21px", lineHeight: "1.25" }}>
+                  Heart-centered
+                </h3>
+                <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.62", color: "#544D5A" }}>
+                  We start from the assumption that everyone is doing their best with what they have. Nothing here is scored, ranked, or kept as a performance record, so people can be honest without it being held against them.
+                </p>
+              </div>
+              <div className="card" style={{ transform: "rotate(1deg)", background: "#fff", border: "1px solid #D8D2DC", borderRadius: "12px", padding: "28px" }}>
+                <svg className="bob" style={{ display: "block", margin: "0 0 14px", animationDelay: "-0.8s" }} viewBox="0 0 100 100" width="56" height="56" stroke="#131114" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6 50q44-58 88 0q-44 58-88 0z" fill="#fff" />
+                  <circle cx="50" cy="50" r="18" fill="#FFF6AD" />
+                  <circle cx="50" cy="50" r="6" fill="#000" />
+                </svg>
+                <h3 style={{ margin: "0 0 12px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "21px", lineHeight: "1.25" }}>
+                  Transparent by design
+                </h3>
+                <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Every question tells you who will see your answer before you type it. Nothing is collected quietly, and nothing gets reported behind the team’s back.
+                </p>
+              </div>
+              <div className="card" style={{ transform: "rotate(-0.8deg)", background: "#fff", border: "1px solid #D8D2DC", borderRadius: "12px", padding: "28px" }}>
+                <svg className="bob" style={{ display: "block", margin: "0 0 14px", animationDelay: "-1.6s" }} viewBox="0 0 100 100" width="56" height="56" stroke="#131114" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect x="12" y="20" width="76" height="66" rx="10" fill="#fff" />
+                  <path d="M12 40h76M32 10v18M68 10v18" fill="none" />
+                  <path d="M34 62l12 12 22-24" fill="none" />
+                </svg>
+                <h3 style={{ margin: "0 0 12px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "21px", lineHeight: "1.25" }}>
+                  Inside the work, not beside it
+                </h3>
+                <p style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.62", color: "#544D5A" }}>
+                  A typical engagement survey runs twice a year and ends up as a slide. This runs weekly, built around the vision your team is already working toward, so whatever surfaces gets used that same week.
+                </p>
+              </div>
             </div>
           </div>
         </section>

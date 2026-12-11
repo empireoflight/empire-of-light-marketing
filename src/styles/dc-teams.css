@@ -67,3 +67,6 @@
 @media (prefers-reduced-motion:reduce) {
 .dc-teams * {animation:none!important;transition:none!important}
 }
+.dc-teams .v1 {animation:dc-teams-bob 4s ease-in-out infinite}
+.dc-teams .v2 {animation:dc-teams-bob 4s -1.3s ease-in-out infinite}
+.dc-teams .v3 {animation:dc-teams-bob 4s -2.6s ease-in-out infinite}

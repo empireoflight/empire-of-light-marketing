@@ -1,6 +1,9 @@
 import { Link } from 'react-router-dom'
 import '../styles/dc-home.css'
 import founderPhoto from '../assets/landing/founder-photo.jpg'
+import homeStepReflect from '../assets/landing/home-step-reflect.webp'
+import homeStepActions from '../assets/landing/home-step-actions.webp'
+import teamVisionScreen from '../assets/landing/team-vision-screen.webp'
 import { isSnowSeason } from '../seasonal'
 import { MarketingHeader } from '../components/MarketingHeader'
 import { MarketingFooter } from '../components/MarketingFooter'
@@ -112,14 +115,14 @@ export default function HomePage() {
               </span>
             </h1>
             <p style={{ margin: "0 auto 40px", maxWidth: "640px", fontSize: "21px", lineHeight: "1.62", color: "rgba(251,247,242,.85)" }}>
-              Empire of Light is a collective intelligence platform that helps people and teams develop a shared vision, move towards it, navigate the friction that emerges, and evolve as they learn.
+              Empire of Light helps people and teams develop a shared vision, move toward it, navigate the friction that emerges, and evolve as they learn.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", justifyContent: "center" }}>
-              <a className="b" href="https://calendar.app.google/2jPMzZfFstQKM49p7" target="_blank" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", background: "#CC973F", color: "#1A120B", boxShadow: "0 0 40px rgba(254,225,106,.28)", border: "1px solid #CC973F" }} onClick={() => trackBooking('home_1')} rel="noreferrer">
-                Book a conversation
+              <a className="b" href="#how" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", background: "#CC973F", color: "#1A120B", boxShadow: "0 0 40px rgba(254,225,106,.28)", border: "1px solid #CC973F" }}>
+                Explore the possibilities
               </a>
-              <a className="b" href="#paths" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", color: "#FBF7F2", border: "1px solid rgba(251,247,242,.32)" }}>
-                Choose your path
+              <a className="b" href="https://calendar.app.google/2jPMzZfFstQKM49p7" target="_blank" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", color: "#FBF7F2", border: "1px solid rgba(251,247,242,.32)" }} onClick={() => trackBooking('home_1')} rel="noreferrer">
+                Book a conversation
               </a>
             </div>
           </div>
@@ -162,18 +165,77 @@ export default function HomePage() {
             </svg>
           </div>
         </section>
+        <section style={{ background: "#FDFAF4", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
+          <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
+            <div style={{ maxWidth: "820px", margin: "0 auto", textAlign: "center" }}>
+              <p style={{ margin: "0 0 20px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#A96D0F" }}>
+                The opportunity
+              </p>
+              <h2 style={{ margin: "0 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(34px,3.75vw,48px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#131114", textWrap: "pretty" }}>
+                What if we could work together differently?
+              </h2>
+              <p style={{ margin: "0 auto 40px", maxWidth: "640px", fontSize: "20px", lineHeight: "1.62", color: "#131114" }}>
+                We spend enormous amounts of time trying to achieve ambitious things together. But the way we work often gets in the way.
+              </p>
+            </div>
+            <ul style={{ margin: "0 0 48px", padding: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,230px),1fr))", gap: "20px" }}>
+              <li className="card" style={{ listStyle: "none", transform: "rotate(-2deg)", background: "#FFF6AD", border: "1.5px solid #131114", borderRadius: "16px", padding: "24px 22px" }}>
+                <p style={{ margin: "0 0 8px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.15" }}>
+                  We plan
+                </p>
+                <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.5", color: "#3d3742" }}>
+                  without really aligning.
+                </p>
+              </li>
+              <li className="card" style={{ listStyle: "none", transform: "rotate(1.5deg)", background: "#fff", border: "1.5px solid #131114", borderRadius: "16px", padding: "24px 22px" }}>
+                <p style={{ margin: "0 0 8px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.15" }}>
+                  We act
+                </p>
+                <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.5", color: "#3d3742" }}>
+                  without understanding what we’re learning.
+                </p>
+              </li>
+              <li className="card" style={{ listStyle: "none", transform: "rotate(-1deg)", background: "#FFD0D3", border: "1.5px solid #131114", borderRadius: "16px", padding: "24px 22px" }}>
+                <p style={{ margin: "0 0 8px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.15" }}>
+                  We avoid friction
+                </p>
+                <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.5", color: "#3d3742" }}>
+                  until it becomes a problem.
+                </p>
+              </li>
+              <li className="card" style={{ listStyle: "none", transform: "rotate(2deg)", background: "#FCD9F0", border: "1.5px solid #131114", borderRadius: "16px", padding: "24px 22px" }}>
+                <p style={{ margin: "0 0 8px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "700", fontSize: "22px", lineHeight: "1.15" }}>
+                  We measure results
+                </p>
+                <p style={{ margin: "0", fontSize: "16.5px", lineHeight: "1.5", color: "#3d3742" }}>
+                  without examining the conditions that created them.
+                </p>
+              </li>
+            </ul>
+            <p style={{ margin: "0 auto", maxWidth: "860px", textAlign: "center", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(24px,2.6vw,34px)", lineHeight: "1.35" }}>
+              What if, instead, we could tap into the intelligence already within us and create something
+              {' '}
+              <span style={{ background: "linear-gradient(90deg,#FFF6AD 0%,#FFD0D3 50%,#FFA9F8 100%)", padding: ".12em .28em 0", borderRadius: ".25em", WebkitBoxDecorationBreak: "clone", boxDecorationBreak: "clone" }}>
+                none of us could have imagined alone?
+              </span>
+            </p>
+          </div>
+        </section>
         <section style={{ background: "#fff", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
           <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
             <p style={{ margin: "0 0 20px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#A96D0F" }}>
               Why this is different
             </p>
             <h2 style={{ margin: "0 0 48px", maxWidth: "900px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(31px,3.44vw,44px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#131114", textWrap: "pretty" }}>
-              Focus on what we can control and let the rest emerge
+              Focus on what we can influence. Let the rest emerge.
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,380px),1fr))", gap: "56px", alignItems: "center" }}>
               <div>
                 <p style={{ margin: "0 0 20px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
-                  When you’re creating something genuinely new, the outcome isn’t fully within your control. Empire of Light focuses instead on what you can influence: your vision, your actions, and the collective intelligence of the group. Results aren’t ignored. They feed back into the system, helping you understand what to change and where to go next.
+                  When you’re creating something genuinely new, the outcome isn’t fully within your control. Empire of Light focuses instead on what you can influence: your vision, your actions, and the collective intelligence of the group.
+                </p>
+                <p style={{ margin: "0 0 16px", fontWeight: "600", fontSize: "18px", lineHeight: "1.62", color: "#131114" }}>
+                  That’s the answer to everything above: a simple cycle you repeat together.
                 </p>
                 <ul style={{ margin: "4px 0 24px", padding: "0", display: "flex", flexWrap: "wrap", gap: "12px 10px", justifyContent: "flex-start" }}>
                   <li style={{ listStyle: "none", transform: "rotate(-3deg)" }}>
@@ -202,56 +264,106 @@ export default function HomePage() {
                     </span>
                   </li>
                 </ul>
-                <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
-                  This cycle came out of my own personal transformation. It turns out to work just as well for teams and groups, which is why there are two ways in.
+              </div>
+              <div style={{ background: "linear-gradient(90deg,#FFF6AD 0%,#FFD0D3 50%,#FFA9F8 100%)", borderRadius: "20px", padding: "clamp(28px,3.4vw,44px)", position: "relative", overflow: "hidden" }}>
+                <svg className="bob" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#131114" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", margin: "0 0 20px" }} aria-hidden="true">
+                  <circle cx="32" cy="32" r="26" fill="#fff" />
+                  <path d="M32 12l6 20-6 20-6-20z" fill="#FF3131" />
+                  <circle cx="32" cy="32" r="3" fill="#131114" />
+                </svg>
+                <p style={{ margin: "0 0 14px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(28px,3vw,40px)", lineHeight: "1.15" }}>
+                  Results are feedback, not the compass.
+                </p>
+                <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.6", color: "#3d3742" }}>
+                  Results aren’t ignored. They feed back into the system, helping you understand what to change and where to go next.
                 </p>
               </div>
-              <svg viewBox="0 0 750 549" width="100%" style={{ display: "block", borderRadius: "16px" }} role="img" aria-label="A heart model for collective transformation: Reimagine, Do, Unlearn, Evolve, in a continuous loop">
-                <defs>
-                  <linearGradient id="hg">
-                    <stop offset="0" stopColor="#FFF6AD" />
-                    <stop offset=".5" stopColor="#FFD0D3" />
-                    <stop offset="1" stopColor="#F3ABF5" />
-                  </linearGradient>
-                </defs>
-                <rect width="750" height="549" fill="url(#hg)" />
-                <text x="375" y="60" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="23" letterSpacing=".4" fill="#000">
-                  A HEART MODEL FOR COLLECTIVE TRANSFORMATION
-                </text>
-                <g transform="translate(75 55)">
-                  <path d="M300 150C270 80 190 50 130 95C70 140 80 230 130 290L300 450L470 290C520 230 530 140 470 95C410 50 330 80 300 150Z" fill="#EBEB85" stroke="#000" strokeWidth="6" strokeLinejoin="round" />
-                  <g>
-                    <animateMotion dur="11s" repeatCount="indefinite" path="M300 150C330 80 410 50 470 95C530 140 520 230 470 290L300 450L130 290C80 230 70 140 130 95C190 50 270 80 300 150Z" />
-                    <circle r="17" fill="#FFF6AD" stroke="#000" strokeWidth="3.500" />
-                    <circle cx="-5" cy="-3" r="2.500" />
-                    <circle cx="5" cy="-3" r="2.500" />
-                    <path d="M-6 4q6 6 12 0" fill="none" stroke="#000" strokeWidth="2.500" strokeLinecap="round">
-                      <animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.32;.42;.6;.72;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-6 4q6 6 12 0;M-6 4q6 6 12 0;M-6 7q6 -6 12 0;M-6 7q6 -6 12 0;M-6 4q6 6 12 0;M-6 4q6 6 12 0" />
-                    </path>
-                  </g>
-                  <path transform="translate(140 88) rotate(-28)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <path transform="translate(497 122) rotate(58)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <path transform="translate(400 356) rotate(136)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <path transform="translate(200 356) rotate(-136)" d="M16 0L-9 -13V13z" fill="#000" />
-                  <rect x="205.0" y="124" width="190" height="52" rx="10" fill="#fff" />
-                  <text x="300" y="160" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    REIMAGINE
-                  </text>
-                  <rect x="466.0" y="206" width="84" height="52" rx="10" fill="#fff" />
-                  <text x="508" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    DO
-                  </text>
-                  <rect x="215.0" y="412" width="170" height="52" rx="10" fill="#fff" />
-                  <text x="300" y="448" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    UNLEARN
-                  </text>
-                  <rect x="17.0" y="206" width="150" height="52" rx="10" fill="#fff" />
-                  <text x="92" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
-                    EVOLVE
-                  </text>
-                </g>
-              </svg>
             </div>
+          </div>
+        </section>
+        <section id="how" style={{ background: "#FDFAF4", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
+          <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
+            <div style={{ maxWidth: "760px", margin: "0 0 48px" }}>
+              <p style={{ margin: "0 0 20px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#A96D0F" }}>
+                How it works
+              </p>
+              <h2 style={{ margin: "0 0 16px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(31px,3.44vw,44px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#131114", textWrap: "pretty" }}>
+                What it looks like in practice
+              </h2>
+              <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
+                Each step starts with individual reflection, then becomes something the group can act on together.
+              </p>
+            </div>
+            <ol style={{ margin: "0", padding: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,240px),1fr))", gap: "24px" }}>
+              <li style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "14px" }}>
+                <div className="card" style={{ transform: "rotate(-1.5deg)", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff", boxShadow: "0 6px 18px rgba(19,17,20,.06)" }}>
+                  <img src={homeStepReflect} alt="Reflection questions in the app" style={{ display: "block", width: "100%", height: "220px", objectFit: "cover", objectPosition: "top" }} />
+                </div>
+                <p style={{ margin: "8px 0 0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "13px", letterSpacing: ".14em", color: "#A96D0F" }}>
+                  01
+                </p>
+                <h3 style={{ margin: "0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "23px", lineHeight: "1.2" }}>
+                  Reflect individually
+                </h3>
+                <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Everyone answers the vision questions on their own first, so the loudest voice in the room isn’t automatically the vision.
+                </p>
+              </li>
+              <li style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "14px" }}>
+                <div className="card" style={{ transform: "rotate(1.2deg)", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff", boxShadow: "0 6px 18px rgba(19,17,20,.06)" }}>
+                  <div style={{ height: "220px", display: "flex", alignItems: "center", background: "#FDFAF4" }}>
+                    <svg viewBox="0 0 400 300" width="100%" style={{ display: "block", background: "#FDFAF4" }} role="img" aria-label="Overlapping circles showing where a team is aligned and where it is not">
+                      <g stroke="#131114" strokeWidth="3.500">
+                        <circle className="v1" cx="160" cy="125" r="80" fill="#FFF6AD" fillOpacity=".85" />
+                        <circle className="v2" cx="240" cy="125" r="80" fill="#FFA9F8" fillOpacity=".7" />
+                        <circle className="v3" cx="200" cy="190" r="80" fill="#FFD0D3" fillOpacity=".7" />
+                      </g>
+                      <path d="M200 162c-12-9-16-15-14-21 3-7 11-7 14-1 3-6 11-6 14 1 2 6-2 12-14 21z" fill="#FF3131" stroke="#131114" strokeWidth="2.500" />
+                      <text x="200" y="292" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="17" letterSpacing="1" fill="#131114">
+                        WHERE WE ALREADY AGREE
+                      </text>
+                    </svg>
+                  </div>
+                </div>
+                <p style={{ margin: "8px 0 0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "13px", letterSpacing: ".14em", color: "#A96D0F" }}>
+                  02
+                </p>
+                <h3 style={{ margin: "0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "23px", lineHeight: "1.2" }}>
+                  Discover alignment and disconnect
+                </h3>
+                <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.62", color: "#544D5A" }}>
+                  The app synthesizes everyone’s answers and flags where you’re already aligned, and where you quietly aren’t.
+                </p>
+              </li>
+              <li style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "14px" }}>
+                <div className="card" style={{ transform: "rotate(-1deg)", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff", boxShadow: "0 6px 18px rgba(19,17,20,.06)" }}>
+                  <img src={teamVisionScreen} alt="A shared vision in the app" style={{ display: "block", width: "100%", height: "220px", objectFit: "cover", objectPosition: "top" }} />
+                </div>
+                <p style={{ margin: "8px 0 0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "13px", letterSpacing: ".14em", color: "#A96D0F" }}>
+                  03
+                </p>
+                <h3 style={{ margin: "0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "23px", lineHeight: "1.2" }}>
+                  Co-create a shared vision
+                </h3>
+                <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Together, turn the disconnect into a bigger view of the problem, and a vision more ambitious than anyone could reach alone.
+                </p>
+              </li>
+              <li style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "14px" }}>
+                <div className="card" style={{ transform: "rotate(1.5deg)", border: "1px solid #D8D2DC", borderRadius: "16px", overflow: "hidden", background: "#fff", boxShadow: "0 6px 18px rgba(19,17,20,.06)" }}>
+                  <img src={homeStepActions} alt="Owners and actions in the app" style={{ display: "block", width: "100%", height: "220px", objectFit: "cover", objectPosition: "top" }} />
+                </div>
+                <p style={{ margin: "8px 0 0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "13px", letterSpacing: ".14em", color: "#A96D0F" }}>
+                  04
+                </p>
+                <h3 style={{ margin: "0", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "23px", lineHeight: "1.2" }}>
+                  Act, learn and evolve
+                </h3>
+                <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Small experiments with clear owners move the vision forward, and what you learn feeds the next cycle.
+                </p>
+              </li>
+            </ol>
           </div>
         </section>
         <section id="paths" style={{ background: "#FDFAF4", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
@@ -411,6 +523,74 @@ export default function HomePage() {
           </div>
         </section>
         <section style={{ background: "#fff", padding: "clamp(60px,7.5vw,96px) clamp(20px,2.5vw,32px)", position: "relative" }}>
+          <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,380px),1fr))", gap: "56px", alignItems: "center", margin: "0 0 56px" }}>
+              <div>
+                <p style={{ margin: "0 0 20px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#A96D0F" }}>
+                  The deeper philosophy
+                </p>
+                <h2 style={{ margin: "0 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(31px,3.44vw,44px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#131114", textWrap: "pretty" }}>
+                  A heart model for collective transformation
+                </h2>
+                <p style={{ margin: "0 0 20px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
+                  This cycle came out of my own personal transformation. It turns out to work just as well for teams and groups, which is why there are two ways in.
+                </p>
+                <p style={{ margin: "0 0 24px", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
+                  Underneath it is a bigger idea: that we can build on collective intelligence and unconditional love instead of repeating old patterns.
+                </p>
+                <Link to="/thesis" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "14px", letterSpacing: ".1em", textTransform: "uppercase", color: "#A96D0F", textDecoration: "none", padding: "8px 0", display: "inline-block" }}>
+                  Explore the full thesis →
+                </Link>
+              </div>
+              <svg viewBox="0 0 750 549" width="100%" style={{ display: "block", borderRadius: "16px" }} role="img" aria-label="A heart model for collective transformation: Reimagine, Do, Unlearn, Evolve, in a continuous loop">
+                <defs>
+                  <linearGradient id="hg">
+                    <stop offset="0" stopColor="#FFF6AD" />
+                    <stop offset=".5" stopColor="#FFD0D3" />
+                    <stop offset="1" stopColor="#F3ABF5" />
+                  </linearGradient>
+                </defs>
+                <rect width="750" height="549" fill="url(#hg)" />
+                <text x="375" y="60" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="23" letterSpacing=".4" fill="#000">
+                  A HEART MODEL FOR COLLECTIVE TRANSFORMATION
+                </text>
+                <g transform="translate(75 55)">
+                  <path d="M300 150C270 80 190 50 130 95C70 140 80 230 130 290L300 450L470 290C520 230 530 140 470 95C410 50 330 80 300 150Z" fill="#EBEB85" stroke="#000" strokeWidth="6" strokeLinejoin="round" />
+                  <g>
+                    <animateMotion dur="11s" repeatCount="indefinite" path="M300 150C330 80 410 50 470 95C530 140 520 230 470 290L300 450L130 290C80 230 70 140 130 95C190 50 270 80 300 150Z" />
+                    <circle r="17" fill="#FFF6AD" stroke="#000" strokeWidth="3.500" />
+                    <circle cx="-5" cy="-3" r="2.500" />
+                    <circle cx="5" cy="-3" r="2.500" />
+                    <path d="M-6 4q6 6 12 0" fill="none" stroke="#000" strokeWidth="2.500" strokeLinecap="round">
+                      <animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.32;.42;.6;.72;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-6 4q6 6 12 0;M-6 4q6 6 12 0;M-6 7q6 -6 12 0;M-6 7q6 -6 12 0;M-6 4q6 6 12 0;M-6 4q6 6 12 0" />
+                    </path>
+                  </g>
+                  <path transform="translate(140 88) rotate(-28)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <path transform="translate(497 122) rotate(58)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <path transform="translate(400 356) rotate(136)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <path transform="translate(200 356) rotate(-136)" d="M16 0L-9 -13V13z" fill="#000" />
+                  <rect x="205.0" y="124" width="190" height="52" rx="10" fill="#fff" />
+                  <text x="300" y="160" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    REIMAGINE
+                  </text>
+                  <rect x="466.0" y="206" width="84" height="52" rx="10" fill="#fff" />
+                  <text x="508" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    DO
+                  </text>
+                  <rect x="215.0" y="412" width="170" height="52" rx="10" fill="#fff" />
+                  <text x="300" y="448" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    UNLEARN
+                  </text>
+                  <rect x="17.0" y="206" width="150" height="52" rx="10" fill="#fff" />
+                  <text x="92" y="242" textAnchor="middle" fontFamily="Josefin Sans, sans-serif" fontWeight="700" fontSize="28" fill="#000">
+                    EVOLVE
+                  </text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </section>
+        <section style={{ background: "#fff", padding: "0 clamp(20px,2.5vw,32px) clamp(60px,7.5vw,96px)", position: "relative" }}>
           <div style={{ maxWidth: "1120px", margin: "0 auto", width: "100%", position: "relative" }}>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,380px),1fr))", gap: "24px" }}>
               <div style={{ background: "#FDFAF4", border: "1px solid #D8D2DC", borderRadius: "16px", boxShadow: "0 1px 2px rgba(19,17,20,.06)", padding: "clamp(24px,3.1vw,40px)", boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "flex-start" }}>

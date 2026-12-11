@@ -67,3 +67,6 @@
 @media (prefers-reduced-motion:reduce) {
 .dc-home * {animation:none!important;transition:none!important}
 }
+.dc-home .v1 {animation:dc-home-bob 4s ease-in-out infinite}
+.dc-home .v2 {animation:dc-home-bob 4s -1.3s ease-in-out infinite}
+.dc-home .v3 {animation:dc-home-bob 4s -2.6s ease-in-out infinite}
