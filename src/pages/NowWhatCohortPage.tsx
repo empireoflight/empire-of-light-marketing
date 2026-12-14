@@ -25,8 +25,6 @@ import {
   Sundae,
 } from './nowWhatArt'
 
-const WEEK_SUNS = [Sun1, Sun2, Sun3, Sun4, Sun5, Sun6]
-
 const GRADIENT = 'linear-gradient(90deg,#FFF6AD 0%,#FFD0D3 50%,#FFA9F8 100%)'
 const YELLOW = '#FFF6AD'
 const PINK = '#FFA9F8'
@@ -54,6 +52,38 @@ const CYCLE = [
   { stage: 'Do', bg: '#FFE3BF', body: 'Start experimenting. Bring your vision into everyday life and see what we might create together.' },
   { stage: 'Unlearn', bg: '#FFD0D3', body: 'Notice the friction, fears, and old patterns that emerge, and question what you’ve been conditioned to accept.' },
   { stage: 'Evolve', bg: PINK, body: 'Learn from what happens. Let your vision grow and change.' },
+]
+
+const WEEKS: { label: string; title: string; body: string; bg: string; suns: (typeof Sun1)[] }[] = [
+  { label: 'Week 1', title: 'Kickoff', body: 'Meet each other and get oriented to the Empire of Light method.', bg: YELLOW, suns: [Sun1] },
+  {
+    label: 'Week 2',
+    title: 'Vision workshop',
+    body: 'Everyone reflects on their own first, then we come together to share what we see. Together we map the themes and trends in our collective vision for a new earth.',
+    bg: '#FFE3BF',
+    suns: [Sun2],
+  },
+  {
+    label: 'Week 3',
+    title: 'Idea selection',
+    body: 'We choose a theme (or two) worth exploring together, brainstorm actions and experiments, and sketch a rough plan for incubating it.',
+    bg: '#FFD0D3',
+    suns: [Sun3],
+  },
+  {
+    label: 'Weeks 4–5',
+    title: 'Explore & incubate',
+    body: 'Using a human-centered design process, we put our ideas to the test. Expect things like market research, interviews or surveys with real people, and prototypes of our ideas.',
+    bg: PINK,
+    suns: [Sun4, Sun5],
+  },
+  {
+    label: 'Week 6',
+    title: 'Where we go from here',
+    body: 'We decide what comes next. Do we carry the love and lessons with us, or keep incubating this into a real thing?',
+    bg: '#fff',
+    suns: [Sun6],
+  },
 ]
 
 const INCLUDES = [
@@ -401,22 +431,59 @@ export default function NowWhatCohortPage() {
         </div>
       </section>
 
+      {/* Week by week */}
+      <section id="weeks" style={{ background: '#FDFAF4', borderTop: '3px solid #000' }}>
+        <div style={{ ...wrap, padding: sectionPad, display: 'flex', flexDirection: 'column', gap: 44 }}>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16, textAlign: 'center' }}>
+            <p style={kicker('#7A4C00')}>Week by week</p>
+            <h2 className="nw-goo" style={labH2('clamp(34px,4.6vw,60px)')}>
+              <span className="nw-lab">Six weeks, together</span>
+            </h2>
+          </div>
+          <ol style={{ margin: '0 auto', padding: 0, width: '100%', maxWidth: 900, display: 'flex', flexDirection: 'column', gap: 24 }}>
+            {WEEKS.map((w, i) => (
+              <li
+                key={w.label}
+                style={{
+                  listStyle: 'none',
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  gap: '16px 28px',
+                  alignItems: 'center',
+                  background: w.bg,
+                  border: '3px solid #000',
+                  borderRadius: 22,
+                  boxShadow: '6px 6px 0 #000',
+                  padding: 'clamp(20px,3vw,30px)',
+                  transform: `rotate(${i % 2 ? 0.5 : -0.5}deg)`,
+                }}
+              >
+                <div style={{ flex: 'none', display: 'flex', gap: 6, width: w.suns.length > 1 ? 210 : 110 }}>
+                  {w.suns.map((Sun, j) => (
+                    <div key={j} style={{ flex: 1 }}>
+                      <Sun />
+                    </div>
+                  ))}
+                </div>
+                <div style={{ flex: '1 1 300px', minWidth: 0 }}>
+                  <p style={{ ...kicker('#7A4C00'), fontSize: 14, marginBottom: 4 }}>{w.label}</p>
+                  <h3 style={{ ...DISPLAY, margin: '0 0 6px', fontWeight: 700, fontSize: 28, lineHeight: 1.15 }}>{w.title}</h3>
+                  <p style={{ margin: 0, fontSize: 18, lineHeight: 1.55, color: '#2b262e' }}>{w.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* What's included */}
       <section style={{ background: YELLOW, borderTop: '3px solid #000' }}>
         <div style={{ ...wrap, padding: sectionPad, display: 'flex', flexDirection: 'column', gap: 40 }}>
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16, textAlign: 'center' }}>
             <p style={kicker()}>What&rsquo;s included</p>
             <h2 className="nw-goo" style={labH2('clamp(34px,4.6vw,60px)')}>
-              <span className="nw-lab">Six weeks, together</span>
+              <span className="nw-lab">What you get</span>
             </h2>
-          </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px 24px', justifyContent: 'center' }}>
-            {WEEK_SUNS.map((Sun, i) => (
-              <div key={i} style={{ flex: '1 1 90px', maxWidth: 150, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6 }}>
-                <Sun />
-                <span style={{ ...DISPLAY, fontWeight: 700, fontSize: 15 }}>Week {i + 1}</span>
-              </div>
-            ))}
           </div>
           <ul style={{ margin: '0 auto', padding: 0, width: '100%', maxWidth: 980, columns: '2 380px', columnGap: 56 }}>
             {INCLUDES.map((item) => (
