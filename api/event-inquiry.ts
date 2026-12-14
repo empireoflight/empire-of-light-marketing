@@ -5,7 +5,7 @@ const FROM_ADDRESS = 'Empire of Light <notifications@app.empireoflightcollective
 const TO_ADDRESS = 'kelly@empireoflightcollective.com'
 
 const OFFERS: Record<string, string> = {
-  cohort: 'Now What? Cohort',
+  cohort: 'New Earth Incubator',
   workshop: 'Hivemindset Vision Program',
   holiday: 'Holiday Edition (free)',
 }
@@ -67,8 +67,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     email?: string
     offer?: string
     event?: string // which event page the visitor came from, e.g. "AI Week"; empty on the generic page
-    source?: string // "program" when sent from a program page (Team Program / Now What? Cohort) rather than an event offer page
-    page?: string // human-readable name of the program page, e.g. "Now What? Cohort page"
+    source?: string // "program" when sent from a program page (Team Program / New Earth Incubator) rather than an event offer page
+    page?: string // human-readable name of the program page, e.g. "New Earth Incubator page"
     message?: string
     subscribe?: boolean // opted in to the email list via the checkbox
     company?: string // honeypot — hidden from real visitors via CSS; bots tend to fill every field

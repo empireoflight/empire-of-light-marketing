@@ -28,7 +28,7 @@ const labelStyle = {
 interface InquiryFormProps {
   /** Which offer this page is about. Sent to /api/event-inquiry, which turns it into the offer name in the email. */
   offer: 'cohort' | 'workshop' | 'holiday'
-  /** Human-readable page name that shows up in Kelly's notification email, e.g. "Now What? Cohort page". */
+  /** Human-readable page name that shows up in Kelly's notification email, e.g. "New Earth Incubator page". */
   page: string
   heading: ReactNode
   intro: string

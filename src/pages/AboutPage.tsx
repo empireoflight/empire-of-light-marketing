@@ -87,7 +87,7 @@ export default function AboutPage() {
           <div style={{ maxWidth: "760px", margin: "0 auto", width: "100%", position: "relative" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.62", color: "#131114" }}>
-                I got sick of being squeezed by a system that doesn’t work for me, so I partner with like-minded people to make work awesome and drive results.
+                I got sick of being squeezed by a system that doesn’t work for me, so I partner with like-minded people to reimagine how we live, work, play, and care for one another...and bring those visions to life.
               </p>
               <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
                 For over 15 years, I worked in product management and UX inside tech — designing complex products, aligning cross-functional teams, navigating ambiguity, and shipping at scale. I learned how organizations actually work: where they stall, where they fracture, and where leverage lives.
@@ -264,7 +264,7 @@ export default function AboutPage() {
                 I am as comfortable with roadmaps and org charts as I am with shadow work and coherence. Because the future won’t be built by choosing one or the other. It will be built by people who can bridge both. Empire of Light is my commitment to that bridge.
               </p>
               <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.62", color: "#544D5A" }}>
-                If you’re ready to evolve your system — and yourself — we’ll get along well.
+                If you’re ready to evolve your system, and yourself, we’ll get along well.
               </p>
             </div>
           </div>
@@ -275,12 +275,9 @@ export default function AboutPage() {
             <p style={{ margin: "0 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontSize: "13px", fontWeight: "600", lineHeight: "1.5", letterSpacing: ".16em", textTransform: "uppercase", color: "#FEE16A" }}>
               The big why
             </p>
-            <h2 style={{ margin: "0 0 24px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(33px,3.59vw,46px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#FBF7F2", textWrap: "pretty" }}>
+            <h2 style={{ margin: "0 0 36px", fontFamily: "'Josefin Sans',sans-serif", fontWeight: "300", fontSize: "clamp(33px,3.59vw,46px)", lineHeight: "1.06", letterSpacing: ".02em", color: "#FBF7F2", textWrap: "pretty" }}>
               The old ways of working are breaking down. That’s not a crisis. It’s an opportunity.
             </h2>
-            <p style={{ margin: "0 auto 36px", maxWidth: "560px", fontSize: "19px", lineHeight: "1.62", color: "rgba(251,247,242,.85)" }}>
-              To build organizations — and communities — that actually work for humans.
-            </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "14px", justifyContent: "center" }}>
               <a className="b" href="https://calendar.app.google/2jPMzZfFstQKM49p7" target="_blank" style={{ fontFamily: "'Josefin Sans',sans-serif", fontWeight: "600", fontSize: "15px", lineHeight: "1.5", textDecoration: "none", textAlign: "center", padding: "17px 32px 14px", borderRadius: "8px", background: "#CC973F", color: "#1A120B", boxShadow: "0 0 40px rgba(254,225,106,.28)", border: "1px solid #CC973F" }} onClick={() => trackBooking('about_1')} rel="noreferrer">
                 Book a conversation

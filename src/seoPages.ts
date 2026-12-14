@@ -16,14 +16,14 @@ export const SEO_PAGES: Record<string, PageSeo> = {
   '/': {
     title: 'Empire of Light | A Heart-Centered Operating System for Collective Intelligence',
     description:
-      'Empire of Light helps people and teams bring more ambitious visions to life faster, with more unity. A heart-centered operating system and collective intelligence platform for teams and Now What? Cohorts.',
+      'Empire of Light helps people and teams bring more ambitious visions to life faster, with more unity. A heart-centered operating system and collective intelligence platform for teams and the New Earth Incubator.',
   },
   '/teams': {
     title: 'Team Program | Empire of Light',
     description:
       'A different way of running a team. Empire of Light helps teams unlock the collective intelligence already inside them: a facilitated engagement plus app for shared vision, aligned action, and processing friction together.',
   },
-  '/now-what-cohort': {
+  '/new-earth-incubator': {
     title: 'Now What? New Earth Incubator | Empire of Light',
     description:
       'What if we stopped trying to make the existing world work for us and started creating a better one? A six-week online incubator, starting in January.',
@@ -84,7 +84,7 @@ export function eventSeo(eventName?: string): PageSeo {
   const attendees = eventName ? `${eventName} attendees` : 'event attendees'
   return {
     title: 'Event Offer: 20% Off | Empire of Light',
-    description: `A special offer for ${attendees}: 20% off a Now What? Cohort or a Hivemindset Vision Program.`,
+    description: `A special offer for ${attendees}: 20% off the New Earth Incubator or a Hivemindset Vision Program.`,
     noindex: true,
   }
 }

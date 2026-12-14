@@ -134,7 +134,7 @@ export default function NowWhatCohortPage() {
 
   return (
     <div className="nw" style={{ width: '100%', overflowX: 'hidden', background: '#FDFAF4', color: '#131114', fontFamily: "'Work Sans', system-ui, sans-serif" }}>
-      <Seo path="/now-what-cohort" />
+      <Seo path="/new-earth-incubator" />
       <GooFilter />
       <MarketingHeader />
 

@@ -17,7 +17,7 @@ const SITE = 'https://www.empireoflightcollective.com'
 const GAME_ENDS = Date.parse('2026-12-31T23:59:59-08:00')
 
 const OFFERS: Record<string, string> = {
-  cohort: 'Now What? Cohort: 20% off + free sticker',
+  cohort: 'New Earth Incubator: 20% off + free sticker',
   team: 'Team Hivemindset Vision Program: 30% off + free sticker',
 }
 
@@ -30,9 +30,9 @@ const STICKERS: Record<string, string> = {
 // What a referred friend is told about each offer, and where it lives on the site.
 const REFERRAL_OFFERS: Record<string, { label: string; blurb: string; path: string }> = {
   cohort: {
-    label: 'the Now What? Cohort',
+    label: 'the New Earth Incubator',
     blurb: 'A six-week group for anyone in the middle of a life shift who wants to figure out what’s next.',
-    path: '/now-what-cohort',
+    path: '/new-earth-incubator',
   },
   team: {
     label: 'the Hivemindset Vision Program',

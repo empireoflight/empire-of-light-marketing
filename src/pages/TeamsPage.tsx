@@ -1016,8 +1016,8 @@ export default function TeamsPage() {
             <p style={{ margin: "24px 0 0", fontSize: "14px", lineHeight: "1.9", color: "rgba(251,247,242,.8)" }}>
               Looking for something for yourself?
               {' '}
-              <Link to="/now-what-cohort" style={{ color: "#FEE16A" }}>
-                Explore the Now What? Cohort →
+              <Link to="/new-earth-incubator" style={{ color: "#FEE16A" }}>
+                Explore the New Earth Incubator →
               </Link>
               {' '}
               ·

@@ -466,7 +466,7 @@ export default function HomePage() {
                   Explore the Team Program →
                 </span>
               </Link>
-              <Link to="/now-what-cohort" className="pc" style={{ background: "#fff", border: "1px solid #D8D2DC", borderRadius: "16px", boxShadow: "0 1px 2px rgba(19,17,20,.06)", padding: "clamp(24px,3.1vw,40px)", boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "flex-start", textDecoration: "none", color: "#131114" }}>
+              <Link to="/new-earth-incubator" className="pc" style={{ background: "#fff", border: "1px solid #D8D2DC", borderRadius: "16px", boxShadow: "0 1px 2px rgba(19,17,20,.06)", padding: "clamp(24px,3.1vw,40px)", boxSizing: "border-box", display: "flex", flexDirection: "column", alignItems: "flex-start", textDecoration: "none", color: "#131114" }}>
                 <div aria-hidden="true" style={{ alignSelf: "center", position: "relative", width: "min(100%,230px)", height: "250px", boxSizing: "border-box", border: "3px solid #131114", borderRadius: "115px 115px 0 0", overflow: "hidden", background: "linear-gradient(90deg,#FFF6AD 0%,#FFD0D3 50%,#FFA9F8 100%)", perspective: "900px", margin: "0 0 28px" }}>
                   <div className="rays" />
                   <div style={{ position: "absolute", left: "0", right: "0", bottom: "0", display: "flex", justifyContent: "flex-end" }}>

@@ -87,16 +87,16 @@ const OFFERS = [
     title: 'Cohort programs',
     body: 'For people experiencing significant life shifts who want to reimagine their lives and start making it happen.',
     cta: 'Join a cohort',
-    to: '/now-what-cohort',
+    to: '/new-earth-incubator',
   },
 ]
 
 const UPCOMING = [
   {
     eyebrow: 'Cohort · Starts January',
-    title: 'Now What? Cohort',
+    title: 'New Earth Incubator',
     body: 'Learn how to navigate change with your heart as a compass and become way more efficient in the process.',
-    to: '/now-what-cohort',
+    to: '/new-earth-incubator',
   },
   {
     eyebrow: 'Workshop · In the new year',

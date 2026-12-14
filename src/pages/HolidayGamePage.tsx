@@ -36,14 +36,14 @@ interface Offer {
 const OFFERS: Offer[] = [
   {
     id: 'cohort',
-    title: '20% off the January Now What? Cohort',
+    title: '20% off the January New Earth Incubator',
     body: 'Great if you’re experiencing some kind of quantum crumble or life shift and you want to figure out what’s next.',
     perk: 'Free sticker with sign-up',
     price: '$250 → $200 per person',
     note: 'Your sticker is mailed once you sign up and pay for the program.',
     color: '#4FD1D9',
     sticker: true,
-    cta: { label: 'See the cohort', to: '/now-what-cohort' },
+    cta: { label: 'See the cohort', to: '/new-earth-incubator' },
   },
   {
     id: 'team',
@@ -78,7 +78,7 @@ const STICKERS = [
 const GAME_ENDS = Date.parse('2026-12-31T23:59:59-08:00')
 
 const REFERRAL_CHOICES = [
-  { id: 'cohort', label: 'Now What? Cohort' },
+  { id: 'cohort', label: 'New Earth Incubator' },
   { id: 'team', label: 'Team Hivemindset Vision Program' },
   { id: 'unsure', label: 'Not sure. You pick!' },
 ]

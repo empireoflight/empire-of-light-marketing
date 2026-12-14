@@ -13,8 +13,8 @@ export function MarketingFooter() {
             <Link to="/teams" className="text-[14px]" style={{ color: '#FEE16A' }}>
               Team Program
             </Link>
-            <Link to="/now-what-cohort" className="text-[14px]" style={{ color: '#FEE16A' }}>
-              Now What? Cohort
+            <Link to="/new-earth-incubator" className="text-[14px]" style={{ color: '#FEE16A' }}>
+              New Earth Incubator
             </Link>
             <Link to="/thesis" className="text-[14px]" style={{ color: '#FEE16A' }}>
               Thesis

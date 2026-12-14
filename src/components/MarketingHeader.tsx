@@ -5,9 +5,8 @@ import { BOOKING_URL, DISPLAY, HEADER_GRADIENT, navLink, navLinkStyle, primaryBu
 
 const NAV_LINKS = [
   { to: '/teams', label: 'Team Program' },
-  { to: '/now-what-cohort', label: 'Now What? Cohort' },
+  { to: '/new-earth-incubator', label: 'New Earth Incubator' },
   { to: '/thesis', label: 'Thesis' },
-  { to: '/living-proof', label: 'Living Proof' },
   { to: '/about', label: 'About' },
 ]
 

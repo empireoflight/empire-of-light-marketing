@@ -25,8 +25,9 @@ function App() {
         <Route path="/living-proof" element={<LivingProofPage />} />
         <Route path="/origin-story" element={<Navigate to="/living-proof" replace />} />
         <Route path="/teams" element={<TeamsPage />} />
-        <Route path="/now-what-cohort" element={<NowWhatCohortPage />} />
-        <Route path="/unmasking-cohort" element={<Navigate to="/now-what-cohort" replace />} />
+        <Route path="/new-earth-incubator" element={<NowWhatCohortPage />} />
+        <Route path="/now-what-cohort" element={<Navigate to="/new-earth-incubator" replace />} />
+        <Route path="/unmasking-cohort" element={<Navigate to="/new-earth-incubator" replace />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/advisory" element={<AdvisoryPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
