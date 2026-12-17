@@ -35,6 +35,12 @@ export const SEO_PAGES: Record<string, PageSeo> = {
     image: '/og-holiday.png',
     noindex: true,
   },
+  '/newsletter/new-year-new-earth': {
+    title: 'New Year, New Earth! | A note from Kelly at Empire of Light',
+    description:
+      'I really do believe we are at the beginning of a shift towards a much better world. A holiday note on the collective awakening, the New Earth Incubator starting in January, and what I\'m exploring in 2027.',
+    image: '/og-newsletter.png',
+  },
   '/art': {
     title: 'Hi, I\'m Kelly | Art and Empire of Light',
     description:

@@ -3,6 +3,7 @@ import { ScrollToTop } from './components/ScrollToTop'
 
 import HomePage from './pages/HomePage'
 import ThesisPage from './pages/ThesisPage'
+import NewsletterNewYearPage from './pages/NewsletterNewYearPage'
 import LivingProofPage from './pages/LivingProofPage'
 import TeamsPage from './pages/TeamsPage'
 import NowWhatCohortPage from './pages/NowWhatCohortPage'
@@ -34,6 +35,7 @@ function App() {
         <Route path="/terms" element={<TermsPage />} />
         <Route path="/lets-chat" element={<LetsChatPage />} />
         <Route path="/holiday" element={<Navigate to="/" replace />} />
+        <Route path="/newsletter/new-year-new-earth" element={<NewsletterNewYearPage />} />
         <Route path="/art" element={<ArtPage />} />
         <Route path="/holiday-game" element={<HolidayGamePage />} />
         <Route path="/event" element={<EventOfferPage />} />
